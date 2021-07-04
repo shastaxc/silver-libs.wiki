@@ -1,4 +1,4 @@
 * [Overview](https://github.com/shastaxc/silver-libs/wiki)
 * Installation
-* Features
+* [Features](https://github.com/shastaxc/silver-libs/wiki/Features)
   * Cancel Outranged WS
