@@ -1,6 +1,6 @@
 One of either Mote library or Selindrile library is required for SilverLibs to work. See below for implementation instructions for whichever library you choose.
 
-## Setup Mote's Library
+## If Using Mote's Library
 
 If you choose to use Mote's library, you do not need to download anything because those files are included with GearSwap. To enable Mote features, your job lua must have a `get_sets` function at the top of your file, and you must import Mote's Include file there and set the version number. Here is an example::
 ```lua
@@ -10,8 +10,6 @@ function get_sets()
   include('Mote-Include.lua') -- Executes job_setup, user_setup, init_gear_sets
 end
 ```
-
-### Integrate SilverLibs
 
 With Mote library now set up, a few more steps must be completed to integrate SilverLibs into your job files:
 
@@ -50,10 +48,8 @@ function job_post_midcast(spell, action, spellMap, eventArgs)
 end
 ```
 
-## Setup Selindrile's Libraries
+## If Using Selindrile's Libraries
 Setting up Selindrile's library take a little more effort than Mote's so you should reference his documentation directly at https://github.com/Selindrile/GearSwap
-
-### Integrate SilverLibs
 
 With Selindrile library now set up, a few more steps must be completed to integrate SilverLibs into your job files:
 
