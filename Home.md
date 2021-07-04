@@ -1,4 +1,4 @@
-# SilverLibs
+# Overview
 FFXI Windower v4 GearSwap library. Hooks into GearSwap to provide additional advanced functionality.
 
 The SilverLibs.lua file contains functionality that is designed to be easily implemented into job files. To use any of these functions, follow the instructions below.
