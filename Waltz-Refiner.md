@@ -2,6 +2,8 @@ Using any Curing Waltz will be intercepted by SilverLibs and will automatically 
 
 ## Implementation
 
+Ensure you have the silibs precast hook in your job lua. See the [Installation page](https://github.com/shastaxc/silver-libs/wiki/Installation) for more details.
+
 ### If Using Mote Libs
 
 If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following:
@@ -23,8 +25,6 @@ Override the numbers based on your own stats while wearing your Curing Waltz gea
 `base_chr` and `base_vit` are your character's CHR and VIT without gear on whatever job you choose to implement this function. `bonus_chr`, `bonus_vit`, `waltz_potency`, and `waltz_self_potency` are the bonuses from gear in your Curing Waltz set.
 
 ### If Using Selindrile Libs
-
-Ensure you have the silibs precast hook in your job lua. See the "Installing SilverLibs" section above for more details.
 
 If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following in your char_job_gear.lua file:
 ```lua
