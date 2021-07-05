@@ -18,7 +18,7 @@ With Mote library now set up, a few more steps must be completed to integrate Si
 ```lua
 silibs = include('SilverLibs')
 ```
-3. Add a few lines of code into all your job luas so that when you enable features, they have the ability to pull info from your lua where needed. If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following:
+3. Add a few lines of code into **all your job luas** so that when you enable features, they have the ability to pull info from your lua where needed. If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following:
 * Add hook inside the function `job_precast`, at the top of the function:
 ```lua
 function job_precast(spell, action, spellMap, eventArgs)
@@ -58,7 +58,7 @@ With Selindrile library now set up, a few more steps must be completed to integr
 ```lua
 silibs = include('SilverLibs')
 ```
-3. Add a few lines of code into all your job luas so that when you enable features, they have the ability to pull info from your lua where needed. If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following:
+3. Add a few lines of code into **all your job luas** so that when you enable features, they have the ability to pull info from your lua where needed. If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following:
 * Add hook inside the function `user_job_precast`, at the top of the function:
 ```lua
 function user_job_precast(spell, spellMap, eventArgs)
