@@ -1,1 +1,0 @@
-# [Installation Instructions](https://github.com/shastaxc/silver-libs/wiki/Installation)
