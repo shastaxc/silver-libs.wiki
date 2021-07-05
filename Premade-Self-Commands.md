@@ -28,7 +28,9 @@ If you have other content in this function, put it below the silibs.self_command
 
 There are a few pre-built commands available to you in SilverLibs. Keep in mind that all gearswap commands can be added to in-game macros with the following pattern: `/con c gs c NameOfCommand`.
 
-These commands can be added to keybinds as well using the following pattern: `send_command('bind !s gs c faceaway')`. The bind command is usually put into the `job_setup` function for Mote's Lib or the `user_job_setup` function for Selindrile's Lib. The table below explains what they do.
+These commands can be added to keybinds as well using the following pattern: `send_command('bind !s gs c faceaway')`. The bind command is usually put into the `job_setup` function for Mote's Lib or the `user_job_setup` function for Selindrile's Lib.
+
+The table below lists all the commands available through SilverLibs and describes what they do.
 
 | Command  | Description |
 | ------------- | ------------- |
