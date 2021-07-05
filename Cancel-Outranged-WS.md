@@ -4,7 +4,7 @@ Cancels the WS command from being sent to the game if you are out of range. Norm
 
 ### If Using Mote Libs
 
-Ensure you have the silibs precast hook in your job lua. See the "Installing SilverLibs" section above for more details.
+Ensure you have the silibs precast hook in your job lua. See the [Installation page](https://github.com/shastaxc/silver-libs/wiki/Installation) for more details.
 
 If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following:
 ```lua
