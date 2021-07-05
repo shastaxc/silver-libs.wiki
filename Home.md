@@ -7,4 +7,4 @@ You may reference my personal GearSwap job files if using Mote's libraries for h
 
 There are no solid examples for implementing this with Selindrile's libraries but it should work as well.
 
-View this wiki's sidebar for instructions on how to install and implement features from SilverLibs.
+**View this wiki's sidebar for instructions on how to install and implement features from SilverLibs.**
