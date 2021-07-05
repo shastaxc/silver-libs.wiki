@@ -26,7 +26,8 @@ end
 
 Simply including the "enable" line from the Implementation section above will allow the re-arming to work. However, if you want more control to turn this function on and off, you can do so with the following command: `gs c toggle RearmingLock`
 
-You can tie this command to a keybind by adding the following line to your `job_setup` function (WIN+W is used here but it can be anything you want):
+You can tie this command to a keybind by adding the following line to your `job_setup` function if using Mote Lib, or `user_job_setup` if using Selindrile's Lib.
 ```lua
 send_command('bind @w gs c toggle RearmingLock')
 ```
+WIN+W is the keybind used in this example, but it can be anything you want.
