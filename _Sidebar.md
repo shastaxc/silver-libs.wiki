@@ -2,7 +2,7 @@
 * [Installation](https://github.com/shastaxc/silver-libs/wiki/Installation)
 * [Features](https://github.com/shastaxc/silver-libs/wiki/Features)
   * [Cancel Outranged WS](https://github.com/shastaxc/silver-libs/wiki/Cancel-Outranged-WS)
-  * Cancel Status-Blocked Action
+  * [Cancel Status-Blocked Actions](https://github.com/shastaxc/silver-libs/wiki/Cancel-Status-Blocked-Actions)
   * Auto Rearm Weapon
   * Auto Set Lockstyle
   * Waltz Refiner
