@@ -2,6 +2,8 @@ When you use a spell, item, ability, etc this will check to see if you have a st
 
 ## Implementation
 
+Ensure you have the silibs precast hook in your job lua. See the [Installation page](https://github.com/shastaxc/silver-libs/wiki/Installation) for more details.
+
 ### If Using Mote Libs
 
 If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following:
@@ -12,8 +14,6 @@ end
 ```
 
 ### If Using Selindrile Libs
-
-Ensure you have the silibs precast hook in your job lua. See the "Installing SilverLibs" section above for more details.
 
 If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following in your char_job_gear.lua file:
 ```lua
