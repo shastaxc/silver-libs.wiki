@@ -1,15 +1,4 @@
-## Installing Mote
-
-If you choose to use Mote's library, you do not need to download anything because those files are included with GearSwap. To enable Mote features, your job lua must have a `get_sets` function at the top of your file, and you must import Mote's Include file there and set the version number. Here is an example::
-```lua
-function get_sets()
-  -- Load and initialize Mote library
-  mote_include_version = 2
-  include('Mote-Include.lua') -- Executes job_setup, user_setup, init_gear_sets
-end
-```
-
-## Implementing SilverLibs
+## Integrating SilverLibs with Mote
 
 With Mote library now set up, a few more steps must be completed to integrate SilverLibs into your job files:
 
