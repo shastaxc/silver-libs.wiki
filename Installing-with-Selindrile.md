@@ -1,7 +1,3 @@
-## Installing Selindrile
-
-Setting up Selindrile's library take a little more effort than Mote's so you should reference his documentation directly at https://github.com/Selindrile/GearSwap
-
 ## Implementing SilverLibs
 
 With Selindrile library now set up, a few more steps must be completed to integrate SilverLibs into your job files:
