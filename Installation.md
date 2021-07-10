@@ -11,6 +11,10 @@ function get_sets()
 end
 ```
 
+### Integrating SilverLibs with Mote
+
+Further instructions: https://github.com/shastaxc/silver-libs/wiki/Installing-with-Mote
+
 ## Installing Selindrile's Library
 
 Setting up Selindrile's library take a little more effort than Mote's so you should reference his documentation directly at https://github.com/Selindrile/GearSwap
