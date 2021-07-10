@@ -11,31 +11,31 @@ silibs = include('SilverLibs')
 ```lua
 function job_precast(spell, action, spellMap, eventArgs)
   silibs.precast_hook(spell, action, spellMap, eventArgs)
-  ----------- All other content goes below this line -----------
+  ----------- Non-silibs content goes below this line -----------
 end
 
 function job_post_precast(spell, action, spellMap, eventArgs)
-  ----------- All other content goes above this line -----------
+  ----------- Non-silibs content goes above this line -----------
   silibs.post_precast_hook(spell, action, spellMap, eventArgs)
 end
 
 function job_midcast(spell, action, spellMap, eventArgs)
   silibs.midcast_hook(spell, action, spellMap, eventArgs)
-  ----------- All other content goes below this line -----------
+  ----------- Non-silibs content goes below this line -----------
 end
 
 function job_post_midcast(spell, action, spellMap, eventArgs)
-  ----------- All other content goes above this line -----------
+  ----------- Non-silibs content goes above this line -----------
   silibs.post_midcast_hook(spell, action, spellMap, eventArgs)
 end
 
 function job_aftercast(spell, action, spellMap, eventArgs)
   silibs.aftercast_hook(spell, action, spellMap, eventArgs)
-  ----------- All other content goes below this line -----------
+  ----------- Non-silibs content goes below this line -----------
 end
 
 function job_post_aftercast(spell, action, spellMap, eventArgs)
-  ----------- All other content goes above this line -----------
+  ----------- Non-silibs content goes above this line -----------
   silibs.post_aftercast_hook(spell, action, spellMap, eventArgs)
 end
 
@@ -56,6 +56,6 @@ end
 
 function job_self_command(cmdParams, eventArgs)
   silibs.self_command(cmdParams, eventArgs)
-  ----------- All other content goes below this line -----------
+  ----------- Non-silibs content goes below this line -----------
 end
 ```
