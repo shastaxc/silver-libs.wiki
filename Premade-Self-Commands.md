@@ -6,23 +6,19 @@ Every GearSwap file has the ability to create custom commands in its job.lua fil
 
 If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following:
 ```lua
-function job_self_command(cmdParams, eventArgs)
-  silibs.self_command(cmdParams, eventArgs)
-  ----------- All other content goes below this line -----------
+function job_setup()
+  silibs.enable_premade_commands()
 end
 ```
-If you have other content in this function, put it below the silibs.self_command function call. **Be aware** that this function changes all cmdParams to lowercase, so if you have other content in `job_self_command` that attempts to match params with capitalization, you should change those to match lowercase params.
 
 ### If Using Selindrile Libs
 
 If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following in your char_job_gear.lua file:
 ```lua
-function user_job_self_command(cmdParams, eventArgs)
-  silibs.self_command(cmdParams, eventArgs)
-  ----------- All other content goes below this line -----------
+function user_job_setup()
+  silibs.enable_premade_commands()
 end
 ```
-If you have other content in this function, put it below the silibs.self_command function call. **Be aware** that this function changes all cmdParams to lowercase, so if you have other content in `user_job_self_command` that attempts to match params with capitalization, you should change those to match lowercase params.
 
 ## Usage
 
