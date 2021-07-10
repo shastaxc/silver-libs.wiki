@@ -7,32 +7,55 @@ With Mote library now set up, a few more steps must be completed to integrate Si
 ```lua
 silibs = include('SilverLibs')
 ```
-3. Add a few lines of code into **all your job luas** so that when you enable features, they have the ability to pull info from your lua where needed. If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following:
-* Add hook inside the function `job_precast`, at the top of the function:
+3. Add a few lines of code into **all of your job luas** so that when you enable features, they have the ability to affect your lua as needed. If the specified functions already exist, just put the silibs part inside of it at the beginning or end as specified. Please add the following:
 ```lua
 function job_precast(spell, action, spellMap, eventArgs)
   silibs.precast_hook(spell, action, spellMap, eventArgs)
   ----------- All other content goes below this line -----------
 end
-```
-* Add hook inside the function `job_post_precast`, at the bottom of the function:
-```lua
+
 function job_post_precast(spell, action, spellMap, eventArgs)
   ----------- All other content goes above this line -----------
   silibs.post_precast_hook(spell, action, spellMap, eventArgs)
 end
-```
-* Add a hook inside the function `job_midcast`, at the top of the function:
-```lua
+
 function job_midcast(spell, action, spellMap, eventArgs)
   silibs.midcast_hook(spell, action, spellMap, eventArgs)
   ----------- All other content goes below this line -----------
 end
-```
-* Add a hook inside the function `job_post_midcast`, at the bottom of the function:
-```lua
+
 function job_post_midcast(spell, action, spellMap, eventArgs)
   ----------- All other content goes above this line -----------
   silibs.post_midcast_hook(spell, action, spellMap, eventArgs)
+end
+
+function job_aftercast(spell, action, spellMap, eventArgs)
+  silibs.aftercast_hook(spell, action, spellMap, eventArgs)
+  ----------- All other content goes below this line -----------
+end
+
+function job_post_aftercast(spell, action, spellMap, eventArgs)
+  ----------- All other content goes above this line -----------
+  silibs.post_aftercast_hook(spell, action, spellMap, eventArgs)
+end
+
+function user_customize_idle_set(idleSet)
+  -- Any non-silibs modifications should go in customize_idle_set function
+  return silibs.customize_idle_set(idleSet)
+end
+
+function user_customize_melee_set(meleeSet)
+  -- Any non-silibs modifications should go in customize_melee_set function
+  return silibs.customize_melee_set(meleeSet)
+end
+
+function user_customize_defense_set(defenseSet)
+  -- Any non-silibs modifications should go in customize_defense_set function
+  return silibs.customize_defense_set(defenseSet)
+end
+
+function job_self_command(cmdParams, eventArgs)
+  silibs.self_command(cmdParams, eventArgs)
+  ----------- All other content goes below this line -----------
 end
 ```
