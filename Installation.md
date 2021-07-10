@@ -18,3 +18,7 @@ Further instructions: https://github.com/shastaxc/silver-libs/wiki/Installing-wi
 ## Installing Selindrile's Library
 
 Setting up Selindrile's library take a little more effort than Mote's so you should reference his documentation directly at https://github.com/Selindrile/GearSwap
+
+### Integrating SilverLibs with Selindrile
+
+Further instructions: https://github.com/shastaxc/silver-libs/wiki/Installing-with-Selindrile
