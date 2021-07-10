@@ -1,4 +1,4 @@
-# Choose One
+# Choose One Base Library
 
 One of either Mote library or Selindrile library is required for SilverLibs to work. See below for implementation instructions for whichever library you choose.
 
