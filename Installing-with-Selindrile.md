@@ -7,32 +7,55 @@ With Selindrile library now set up, a few more steps must be completed to integr
 ```lua
 silibs = include('SilverLibs')
 ```
-3. Add a few lines of code into **all your job luas** so that when you enable features, they have the ability to pull info from your lua where needed. If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following:
-* Add hook inside the function `user_job_precast`, at the top of the function:
+3. Add a few lines of code into **all of your job luas** so that when you enable features, they have the ability to affect your lua as needed. If the specified functions already exist move that code to another function as specified. Please add the following:
 ```lua
 function user_job_precast(spell, spellMap, eventArgs)
+  -- Any non-silibs modifications should go in user_job_precast function
   silibs.precast_hook(spell, nil, spellMap, eventArgs)
-  ----------- All other content goes below this line -----------
 end
-```
-* Add hook inside the function `extra_user_post_precast`, at the bottom of the function:
-```lua
+
 function extra_user_post_precast(spell, spellMap, eventArgs)
-  ----------- All other content goes above this line -----------
+  -- Any non-silibs modifications should go in user_job_post_precast function
   silibs.post_precast_hook(spell, nil, spellMap, eventArgs)
 end
-```
-* Add a hook inside the function `user_job_midcast`, at the top of the function:
-```lua
+
 function user_job_midcast(spell, spellMap, eventArgs)
+  -- Any non-silibs modifications should go in user_job_midcast function
   silibs.midcast_hook(spell, nil, spellMap, eventArgs)
-  ----------- All other content goes below this line -----------
 end
-```
-* Add a hook inside the function `extra_user_post_midcast`, at the bottom of the function:
-```lua
+
 function extra_user_post_midcast(spell, spellMap, eventArgs)
-  ----------- All other content goes above this line -----------
+  -- Any non-silibs modifications should go in user_job_post_midcast function
   silibs.post_midcast_hook(spell, nil, spellMap, eventArgs)
+end
+
+function extra_user_job_aftercast(spell, action, spellMap, eventArgs)
+  -- Any non-silibs modifications should go in user_job_aftercast function
+  silibs.aftercast_hook(spell, action, spellMap, eventArgs)
+end
+
+function extra_user_job_post_aftercast(spell, action, spellMap, eventArgs)
+  -- Any non-silibs modifications should go in user_job_post_aftercast function
+  silibs.post_aftercast_hook(spell, action, spellMap, eventArgs)
+end
+
+function user_job_customize_idle_set(idleSet)
+  -- Any non-silibs modifications should go in user_customize_idle_set function
+  return silibs.customize_idle_set(idleSet)
+end
+
+function user_job_customize_melee_set(meleeSet)
+  -- Any non-silibs modifications should go in user_customize_melee_set function
+  return silibs.customize_melee_set(meleeSet)
+end
+
+function user_job_customize_defense_set(defenseSet)
+  -- Any non-silibs modifications should go in user_customize_defense_set function
+  return silibs.customize_defense_set(defenseSet)
+end
+
+function user_self_command(cmdParams, eventArgs)
+  -- Any non-silibs modifications should go in user_job_self_command function
+  silibs.self_command(cmdParams, eventArgs)
 end
 ```
