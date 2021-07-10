@@ -19,24 +19,23 @@ Keybind commands are usually defined in the `job_setup` function in Mote Lib, or
 If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following:
 ```lua
 function job_setup()
-  silibs.enable_th_fix()
+  silibs.enable_th()
 end
 ```
 
-Make sure the `Mote-TreasureHunter` library is imported somewhere in your job lua. This can be done with the following line of code, usually in your `job_setup` function: `include('Mote-TreasureHunter')`.
+Make sure the `Mote-TreasureHunter` library is **NOT** imported anywhere in your luas. If you see `Mote-TreasureHunter` anywhere, **remove it**.
 
-Must remove the function `th_action_check` from your job file if it is there. Optionally, you can remove any references of `info.default_ja_ids` and `info.default_u_ja_ids` from your job file since they will do nothing now.
+Optionally, you can remove any references of `th_action_check`, `info.default_ja_ids`, and `info.default_u_ja_ids` from your job file since they will do nothing now.
 
 ### If Using Selindrile Libs
 
 If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following in your char_job_gear.lua file:
 ```lua
 function user_job_setup()
-  silibs.enable_th_fix()
+  silibs.enable_th()
 end
 ```
-
-Must remove the function `th_action_check` from your char_job_gear.lua file if it is there. Optionally, you can remove any references of `info.th_ma_ids`, `info.th_ws_ids`, `info.th_ja_ids`, and `info.th_u_ja_ids` from your job file since they will do nothing now.
+Optionally, you can remove any references of `th_action_check`, `info.th_ma_ids`, `info.th_ws_ids`, `info.th_ja_ids`, and `info.th_u_ja_ids` from your job file since they will do nothing now.
 
 In the THF.lua, there are some lines of code you should remove which brute-force TH gear to be used even when it's not necessary. For example, it will cause Aeolian Edge and Ranged Attacks to always use TH gear even in Tag mode. This is sub-optimal and SilverLibs will use the TH gear with those weaponskills in a smarter, more efficient manner. Typically, modifying the JOB.lua files in Selindrile's library is not recommended, but there is no other way to disable this behavior. Below is a list of the code you should remove, along with a snippet of the code for reference:
 * Lines 290-292:
