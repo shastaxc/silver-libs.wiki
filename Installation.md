@@ -1,3 +1,7 @@
+## Backup
+
+Back up all your GearSwap files before you begin, in case something goes wrong.
+
 # Choose One Base Library
 
 One of either Mote library or Selindrile library is required for SilverLibs to work. See below for implementation instructions for whichever library you choose.
