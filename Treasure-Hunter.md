@@ -88,17 +88,16 @@ send_command('bind ^` gs c cycle treasuremode')
 silibs.enable_th({starting_mode='Fulltime'})
 ```
 
-**Defining AoE tag actions.** TH can be applied when performing AoE actions in Tag mode if any mobs within range of the AoE are not yet tagged. Only works for radial AoE (not linear or conal). There is a default list of actions defined for this behavior, but you can define your own list by setting the `aoe_actions` config parameter in the enabling function. Setting any aoe actions at all will completely override the default list. Action names are case-sensitive. Be sure to include both its name and range (in yalms).
+**Defining AoE tag actions.** TH can be applied when performing AoE actions in Tag mode if any mobs within range of the AoE are not yet tagged. Treats all AoE actions as radial/circular; linear and conal actions may therefore cause TH gear to be equipped even if it only hits tagged mobs. Radial AoEs are recommended for tagging. There is a default list of actions defined for this behavior, but you can add or overwrite entries in this list by setting the `aoe_actions` config parameter in the enabling function. Action names are case-sensitive. Be sure to include the `name`, `aoe_range` in yalms (not the range that allows you to cast it, but the range of the AoE effect itself), and a true/false value for `aoe_center_self` to indicate if the effect is centered on yourself or an enemy.
 
 Example configuration:
 ```lua
 silibs.enable_th({
   starting_mode='Fulltime',
   aoe_actions={
-    {name="Aeolian Edge",range=10,center_self=false},
-    {name="Cyclone",range=10,center_self=false},
-    {name="Diaga",range=10,center_self=false},
-    {name="Geist Wall",range=4.97,center_self=true}
+    {name="Aeolian Edge",aoe_range=10,aoe_center_self=false},
+    {name="Diaga",aoe_range=10,aoe_center_self=false},
+    {name="Geist Wall",aoe_range=4.97,center_self=true}
   }
 })
 ```
