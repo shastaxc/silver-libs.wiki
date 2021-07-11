@@ -9,36 +9,36 @@ Ensure you have the silibs precast hook in your job lua. See the [Installation p
 If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following:
 ```lua
 function job_setup()
-  silibs.enable_waltz_refiner({
-    ['base_chr'] = 100,
-    ['base_vit'] = 100,
-    ['bonus_chr'] = 100,
-    ['bonus_vit'] = 100,
-    ['waltz_potency'] = 25,
-    ['waltz_self_potency'] = 15,
-    ['est_non_party_target_hp'] = 2000,
-  })
+  silibs.enable_waltz_refiner()
 end
 ```
-Override the numbers based on your own stats while wearing your Curing Waltz gear set. Any of these settings that are omitted will cause the refiner to use defaults (which are the numbers listed in the code snippet above).
-
-`base_chr` and `base_vit` are your character's CHR and VIT without gear on whatever job you choose to implement this function. `bonus_chr`, `bonus_vit`, `waltz_potency`, and `waltz_self_potency` are the bonuses from gear in your Curing Waltz set.
 
 ### If Using Selindrile Libs
 
 If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following in your char_job_gear.lua file:
 ```lua
 function user_job_setup()
-  silibs.enable_waltz_refiner({
-    ['base_chr'] = 100,
-    ['base_vit'] = 100,
-    ['bonus_chr'] = 100,
-    ['bonus_vit'] = 100,
-    ['waltz_potency'] = 25,
-    ['waltz_self_potency'] = 15,
-    ['est_non_party_target_hp'] = 2000,
-  })
+  silibs.enable_waltz_refiner()
 end
+```
+
+### Configuration Options
+
+Override defaults with your own stats that you have while wearing your Curing Waltz gear set. If not defined, it will use defaults which will very likely be inaccurate.
+
+`base_chr` and `base_vit` are your character's CHR and VIT without gear on whatever job you choose to implement this function. `bonus_chr`, `bonus_vit`, `waltz_potency`, and `waltz_self_potency` are the bonuses from gear in your Curing Waltz set.
+
+Example configuration:
+```lua
+silibs.enable_waltz_refiner({
+  base_chr = 100,
+  base_vit = 100,
+  bonus_chr = 100,
+  bonus_vit = 100,
+  waltz_potency = 25,
+  waltz_self_potency = 15,
+  est_non_party_target_hp = 2000,
+})
 ```
 
 ## Details on How It Works
