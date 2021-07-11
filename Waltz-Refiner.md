@@ -24,7 +24,7 @@ end
 
 ### Configuration Options
 
-**Set stats for more accurate curing tier selection.* Override defaults with your own stats that you have while wearing your Curing Waltz gear set. If not defined, it will use defaults which will very likely be inaccurate. `base_chr` and `base_vit` are your character's CHR and VIT without gear. `bonus_chr`, `bonus_vit`, `waltz_potency`, and `waltz_self_potency` are the bonuses from gear in your Curing Waltz set.
+**Set stats for more accurate curing tier selection.** Override defaults with your own stats that you have while wearing your Curing Waltz gear set. If not defined, it will use defaults which will very likely be inaccurate. `base_chr` and `base_vit` are your character's CHR and VIT without gear. `bonus_chr`, `bonus_vit`, `waltz_potency`, and `waltz_self_potency` are the bonuses from gear in your Curing Waltz set.
 
 Example configuration:
 ```lua
