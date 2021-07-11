@@ -27,6 +27,16 @@ Make sure the `Mote-TreasureHunter` library is **NOT** imported anywhere in your
 
 Optionally, you can remove any references of `th_action_check`, `info.default_ja_ids`, and `info.default_u_ja_ids` from your job file since they will do nothing now.
 
+Valid TreasureModes are: `None`, `Tag`, `SATA`, and `Fulltime`. If you want to start in a specific TreasureMode besides the default (`Tag` for THF, `None` for everyone else), you can set this in the enabling function like so:
+```lua
+silibs.enable_th({starting_mode='Fulltime'})
+```
+
+Create a keybind to change TreasureMode, usually by putting it in your `job_setup` function:
+```lua
+send_command('bind ^` gs c cycle treasuremode')
+```
+
 ### If Using Selindrile Libs
 
 If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following in your char_job_gear.lua file:
@@ -64,6 +74,16 @@ if (spell.english == 'Aeolian Edge' or spell.english == 'Cyclone') and state.Tre
   equip(sets.TreasureHunter)
   return
 end
+```
+
+Valid TreasureModes are: `None`, `Tag`, `SATA`, and `Fulltime`. If you want to start in a specific TreasureMode besides the default (`Tag` for THF, `None` for everyone else), you can set this in the enabling function like so:
+```lua
+silibs.enable_th({starting_mode='Fulltime'})
+```
+
+Create a keybind to change TreasureMode, usually by putting it in your `user_job_setup` function:
+```lua
+send_command('bind ^` gs c cycle treasuremode')
 ```
 
 ### How is this different from Mote-TreasureHunter or Sel-TreasureHunter?
