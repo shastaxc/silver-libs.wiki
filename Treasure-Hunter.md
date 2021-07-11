@@ -90,7 +90,7 @@ silibs.enable_th({starting_mode='Fulltime'})
 
 **Defining AoE tag actions.** TH can be applied when performing AoE actions in Tag mode if any mobs within range of the AoE are not yet tagged. There is a default list of actions defined for this behavior, but you can define even more by setting the `aoe_actions` config parameter in the enabling function.
 
-Example for config parameters:
+Example configuration:
 ```lua
 silibs.enable_th({
   starting_mode='Fulltime',
