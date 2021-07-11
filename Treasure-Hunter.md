@@ -88,13 +88,17 @@ send_command('bind ^` gs c cycle treasuremode')
 silibs.enable_th({starting_mode='Fulltime'})
 ```
 
-**Defining AoE tag actions.** TH can be applied when performing AoE actions in Tag mode if any mobs within range of the AoE are not yet tagged. There is a default list of actions defined for this behavior, but you can define even more by setting the `aoe_actions` config parameter in the enabling function. It is case-sensitive.
+**Defining AoE tag actions.** TH can be applied when performing AoE actions in Tag mode if any mobs within range of the AoE are not yet tagged. Only works for radial AoE (not linear or conal). There is a default list of actions defined for this behavior, but you can define your own list by setting the `aoe_actions` config parameter in the enabling function. Setting any aoe actions at all will completely override the default list. Action names are case-sensitive. Be sure to include both its name and range (in yalms).
 
 Example configuration:
 ```lua
 silibs.enable_th({
   starting_mode='Fulltime',
-  aoe_actions={'Aeolian Edge', 'Cyclone', 'Diaga'}
+  aoe_actions={
+    {name='Aeolian Edge',range='12'},
+    {name='Cyclone',range='12'},
+    {name='Diaga',range='12'}
+  }
 })
 ```
 
