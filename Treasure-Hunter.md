@@ -95,9 +95,10 @@ Example configuration:
 silibs.enable_th({
   starting_mode='Fulltime',
   aoe_actions={
-    {name='Aeolian Edge',range=12},
-    {name='Cyclone',range=12},
-    {name='Diaga',range=12}
+    {name='Aeolian Edge',range=10,center='target'},
+    {name='Cyclone',range=10,center='target'},
+    {name='Diaga',range=10,center='target'},
+    {name='Geist Wall',range=4.97,center='self'}
   }
 })
 ```
