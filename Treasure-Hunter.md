@@ -83,12 +83,12 @@ send_command('bind ^` gs c cycle treasuremode')
 
 ### Configuration Options
 
-Valid TreasureModes are: `None`, `Tag`, `SATA`, and `Fulltime`. If you want to start in a specific TreasureMode besides the default (`Tag` for THF, `None` for everyone else), you can set this using the `starting_mode` config parameter in the enabling function.
+**Setting a default/starting TH mode.** Valid TreasureModes are: `None`, `Tag`, `SATA`, and `Fulltime`. If you want to start in a specific TreasureMode besides the default (`Tag` for THF, `None` for everyone else), you can set this using the `starting_mode` config parameter in the enabling function.
 ```lua
 silibs.enable_th({starting_mode='Fulltime'})
 ```
 
-TH can be applied when performing AoE actions in Tag mode if any mobs within range of the AoE are not yet tagged. There is a default list of actions defined for this behavior, but you can define even more by setting the `aoe_actions` config parameter in the enabling function.
+**Defining AoE tag actions.** TH can be applied when performing AoE actions in Tag mode if any mobs within range of the AoE are not yet tagged. There is a default list of actions defined for this behavior, but you can define even more by setting the `aoe_actions` config parameter in the enabling function.
 
 Example for config parameters:
 ```lua
