@@ -20,7 +20,7 @@ function user_job_setup()
 end
 ```
 
-### Disabling lowercase param rewrite
+#### Disabling lowercase param rewrite
 
 By default, this feature will also force all cmdParams to lowercase. If you need to keep capitalization in your commands, you can disable this lowercase overwrite by setting it in the feature enabling command like so:
 ```lua
