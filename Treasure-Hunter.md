@@ -101,7 +101,7 @@ silibs.enable_th({starting_mode='Fulltime'})
 | Grand Slam       | Thundara    |
 | Bomb Toss        | Watera      |
 
-**Disable AoE Tagging.** AoE TH tagging can be disabled while leaving normal single target TH functionality in place. This will allow you to be in `Tag` mode, but when you use an AoE like Aeolian Edge, it will not use your TH gear. This means that even though you might hit other enemies with your AoE, the first time you perform a single target or directed attack at them, your TH will still equip.
+**Disable AoE Tagging.** AoE TH tagging can be disabled while leaving normal single target TH functionality in place. This will allow you to be in `Tag` mode, but when you use an AoE like Aeolian Edge, it will not use your TH gear. This means that even though you might hit other enemies with your AoE, the first time you perform a single target or directed attack at them, your TH will still equip. You can set this by adding `disable_aoe_tag=true` to the configuration parameters.
 
 Example configuration:
 ```lua
