@@ -126,7 +126,7 @@ There are a few things which the Mote/Sel TH libraries do not do correctly, and 
 | ---------- | ---------- | ---- | ---------- |
 | Tag while out of combat | **Works!** | Only if you write the logic yourself, otherwise will prevent actual tagging from working at all. | Uses TH gear for some actions like Ranged Attacks, but not others and those others will prevent actual tagging from working afterward. |
 | Tag enemy while engaged with another enemy | **Works!** | Nope. | Only certain actions like Ranged Attack or Aeolian Edge. |
-| Efficient AoE TH | **Planned Feature** | Doesn't even try. | Forces all Aeolian Edge and Cyclone to use TH (inefficient) but other AoE abilities are not guaranteed to work properly. |
+| Efficient AoE TH | **Works!** | Doesn't even try. | Forces all Aeolian Edge and Cyclone to use TH (inefficient) but other AoE abilities are not guaranteed to work properly. |
 | All offensive actions mark enemy as tagged | **Works!** | Requires custom definitions of each individual action you want to count as a "TH Tag" action. Requires you to create custom sets in your job lua to force TH to apply properly. | Requires custom definitions of each individual action you want to count as a "TH Tag" action. Requires you to create custom sets in your job lua to force TH to apply properly. |
 
 ### TODO 
