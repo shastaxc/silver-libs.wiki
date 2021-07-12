@@ -83,7 +83,7 @@ send_command('bind ^` gs c cycle treasuremode')
 silibs.enable_th({starting_mode='Fulltime'})
 ```
 
-**Defining AoE tag actions.** TH can be applied when performing AoE actions in Tag mode if any mobs within range of the AoE are not yet tagged. Treats all AoE actions as radial/circular; linear and conal actions may therefore cause TH gear to be equipped even if it only hits tagged mobs. Radial AoEs are recommended for tagging. There is a default list of actions defined for this behavior, but you can add or overwrite entries in this list by setting the `aoe_actions` config parameter in the enabling function. Action names are case-sensitive. Be sure to include the `name`, `aoe_range` in yalms (not the range that allows you to cast it, but the range of the AoE effect itself), and a true/false value for `aoe_center_self` to indicate if the effect is centered on yourself or an enemy. The following table lists all AoE actions that will attempt to apply TH if a non-tagged enemy is in range of it:
+**Defining extra AoE tag actions.** TH can be applied when performing AoE actions in Tag mode if any mobs within range of the AoE are not yet tagged. Treats all AoE actions as radial/circular; linear and conal actions may therefore cause TH gear to be equipped even if it only hits tagged mobs. Radial AoEs are recommended for tagging. There is a default list of actions defined for this behavior, but you can add or overwrite entries in this list by setting the `aoe_actions` config parameter in the enabling function. Action names are case-sensitive. Be sure to include the `name`, `aoe_range` in yalms (not the range that allows you to cast it, but the range of the AoE effect itself), and a true/false value for `aoe_center_self` to indicate if the effect is centered on yourself or an enemy. The following table lists all AoE actions that will attempt to apply TH if a non-tagged enemy is in range of it:
 
 | Blue Magic       | Black Magic | Weaponskills  | White Magic |
 | ---------------- | ----------- | ------------- | ----------- |
@@ -101,6 +101,8 @@ silibs.enable_th({starting_mode='Fulltime'})
 | Grand Slam       | Thundara    |
 | Bomb Toss        | Watera      |
 
+**Disable AoE Tagging.** AoE TH tagging can be disabled while leaving normal single target TH functionality in place. This will allow you to be in `Tag` mode, but when you use an AoE like Aeolian Edge, it will not use your TH gear. This means that even though you might hit other enemies with your AoE, the first time you perform a single target or directed attack at them, your TH will still equip.
+
 Example configuration:
 ```lua
 silibs.enable_th({
@@ -109,7 +111,8 @@ silibs.enable_th({
     {name="Aeolian Edge",aoe_range=10,aoe_center_self=false},
     {name="Diaga",aoe_range=10,aoe_center_self=false},
     {name="Geist Wall",aoe_range=4.97,center_self=true}
-  }
+  },
+  disable_aoe_tag=true
 })
 ```
 
