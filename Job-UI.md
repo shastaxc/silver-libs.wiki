@@ -21,3 +21,16 @@ function user_job_setup()
   silibs.enable_ui()
 end
 ```
+
+### Configuration Options
+
+**Positioning.** You have the option to set the UI left/right alignment, x position, and y position. This can be done by including a config definition when enabling your function in the job lua.
+```lua
+silibs.enable_ui({
+  geo_luopan={
+    align_right=true,
+    x=-250,
+    y=75,
+  }
+})
+```
