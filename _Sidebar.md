@@ -10,3 +10,4 @@
   * [Waltz Refiner](https://github.com/shastaxc/silver-libs/wiki/Waltz-Refiner)
   * [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands)
   * [Treasure Hunter](https://github.com/shastaxc/silver-libs/wiki/Treasure-Hunter)
+  * [Job UI](https://github.com/shastaxc/silver-libs/wiki/Job-UI)
