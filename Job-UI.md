@@ -24,7 +24,8 @@ end
 
 ### Configuration Options
 
-**Toggle visibility.** You can hide/show the UI by setting up a keybind. Example keybind: `send_command('bind ^l gs c toggle ShowLuopanUi')`
+**Toggle visibility.** You can hide/show the UI by setting up a keybind. Example keybind:
+`send_command('bind ^l gs c toggle ShowLuopanUi')`
 
 **Positioning.** You have the option to set the UI left/right alignment, x position, and y position. This can be done by including a config definition when enabling your function in the job lua. See example config for reference.
 
