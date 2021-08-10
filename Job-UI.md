@@ -2,7 +2,7 @@ Some jobs have extra UI elements available that you can enable and customize. Fo
 
 ## Implementation
 
-Ensure you have the silibs precast hook in your job lua. See the [Installation page](https://github.com/shastaxc/silver-libs/wiki/Installation) for more details.
+Ensure you have the silibs aftercast hook in your job lua. See the [Installation page](https://github.com/shastaxc/silver-libs/wiki/Installation) for more details.
 
 ### If Using Mote Libs
 
@@ -23,6 +23,8 @@ end
 ```
 
 ### Configuration Options
+
+**Toggle visibility.** You can hide/show the UI by setting up a keybind. Example keybind: `send_command('bind ^l gs c toggle ShowLuopanUi')`
 
 **Positioning.** You have the option to set the UI left/right alignment, x position, and y position. This can be done by including a config definition when enabling your function in the job lua. See example config for reference.
 
