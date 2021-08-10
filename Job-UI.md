@@ -24,7 +24,9 @@ end
 
 ### Configuration Options
 
-**Positioning.** You have the option to set the UI left/right alignment, x position, and y position. This can be done by including a config definition when enabling your function in the job lua.
+**Positioning.** You have the option to set the UI left/right alignment, x position, and y position. This can be done by including a config definition when enabling your function in the job lua. See example config for reference.
+
+Example configuration:
 ```lua
 silibs.enable_ui({
   geo_luopan={
