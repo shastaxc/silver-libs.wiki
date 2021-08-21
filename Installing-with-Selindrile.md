@@ -9,6 +9,11 @@ silibs = include('SilverLibs')
 ```
 3. Add a few lines of code into **all of your job luas** so that when you enable features, they have the ability to affect your lua as needed. If the specified functions already exist move that code to another function as specified. Please add the following:
 ```lua
+function extra_user_setup()
+  silibs.user_setup_hook()
+  ----------- Non-silibs content goes below this line -----------
+end
+
 function user_job_precast(spell, spellMap, eventArgs)
   -- Any non-silibs modifications should go in user_job_precast function
   silibs.precast_hook(spell, nil, spellMap, eventArgs)
