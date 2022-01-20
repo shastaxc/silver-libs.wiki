@@ -3,7 +3,7 @@
 With Mote library now set up, a few more steps must be completed to integrate SilverLibs into your job files:
 
 1. Move the `SilverLibs.lua` file into the `gearswap/libs` folder.
-2. In your character's global file, add the following to the top. If you don't have a global file, you can add it to the top of your job lua file.
+2. In your character's global file, add the following to the top. If you don't have a global file, you can add it to your job lua file right after the `include('Mote-Include.lua')`.
 ```lua
 silibs = include('SilverLibs')
 ```
