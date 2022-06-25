@@ -8,6 +8,8 @@ Ensure you have the silibs post_precast and post_midcast hooks in your job lua. 
 
 Must have a set named `sets.TreasureHunter`. This does not need to be a complete set, as it will be overlaid on top of your normal sets for whatever action you use against an enemy (only if you have TH mode turned on).
 
+You must also have a set named `sets.TreasureHunter.RA`. This one will be used when you make a ranged attack. This can be set to the same as your `sets.TreasureHunter` set if you wish. But if your normal set uses a range/ammo TH item (like Perfect Lucky Egg) then you will be unable to perform your attack. This RA set is the solution to that problem.
+
 Set up a keybind for turning TH mode on and off. This can be done with a command such as:
 ```lua
   send_command('bind ^` gs c cycle treasuremode')
