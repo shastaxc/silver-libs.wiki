@@ -8,10 +8,10 @@ The default spell list includes the following spells:
 | Spell Type    | Spell Names   |
 | ------------- | ------------- |
 | WhiteMagic    | Banish, Banish II, Banish III, Banishga, Banishga II, Arise, Raise, Raise II, Raise III, Reraise, Reraise II, Reraise III, Reraise IV, Reraise V, Cure, Full Cure, Recall-Jugner, Recall-Meriph, Recall-Pashh, Teleport-Altep, Teleport-Dem, Teleport-Holla, Teleport-Mea, Teleport-Vahzl, Teleport-Yhoat  |
-| BlackMagic    | Content Cell  |
-| BardSong      | Content Cell  |
-| Ninjutsu      | Content Cell  |
-| SummonerPact  | Content Cell  |
-| BlueMagic     | Content Cell  |
-| Geomancy      | Content Cell  |
-| Trust         | Content Cell  |
+| BlackMagic    | Tractor, Escape, Retrace, Warp, Warp II |
+| BardSong      | None          |
+| Ninjutsu      | Myoshu: Ichi, Gekka: Ichi, Yain: Ichi, Kakka: Ichi |
+| SummonerPact  | All but Atomos |
+| BlueMagic     | Cocoon, Feather Barrier, Memento Mori, Zephyr Mantle, Amplification, Triumphant Roar, Exuviation, Osmosis, Fantod, Winds of Promy., Barrier Tusk, O. Counterstance, Pyric Bulwark, Harden Shell |
+| Geomancy      | None          |
+| Trust         | All           |
