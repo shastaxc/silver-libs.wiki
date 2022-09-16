@@ -11,3 +11,4 @@
   * [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands)
   * [Treasure Hunter](https://github.com/shastaxc/silver-libs/wiki/Treasure-Hunter)
   * [Job UI](https://github.com/shastaxc/silver-libs/wiki/Job-UI)
+  * [Precast Sets](https://github.com/shastaxc/silver-libs/wiki/precast-sets)
