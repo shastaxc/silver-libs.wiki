@@ -22,8 +22,8 @@ You can customize the list to be different than the one above by using a special
 ```
 function job_setup()
   silibs.customize_quick_magic_spells({
-    ['BlackMagic'] = S{'Tractor', 'Escape', 'Retrace'},
-    ['BlueMagic'] = S{},
+    ['BlackMagic'] = {'Tractor', 'Escape', 'Retrace'},
+    ['BlueMagic'] = {},
   })
 end
 ```
