@@ -16,6 +16,19 @@ The default spell list includes the following spells:
 | Geomancy      | None          |
 | Trust         | All           |
 
+### Customizing the quick magic spell list
+
+You can customize the list to be different than the one above by using a special function to send a table to SilverLibs that it will use instead of the defaults. Trust category cannot be overwritten and will always use your QuickMagic set if it exists. You must overwrite the list for a whole category to change it, but you do not need to include ALL categories. If you include WhiteMagic but exclude BlackMagic, it will use your custom list for WhiteMagic and the default list for BlackMagic. The function to customize the list must be put in your `job_setup()` function in your job lua and you give it a Lua table which will look something like this:
+```
+function job_setup()
+  silibs.customize_quick_magic_spells({
+    ['BlackMagic'] = S{'Tractor', 'Escape', 'Retrace'},
+    ['BlueMagic'] = S{},
+  })
+end
+```
+In the example above, it would overwrite the default BlackMagic and BlueMagic quick magic spell lists. This effectively removes "Warp" and "Warp II" from being cast with the quick magic set, and also removes all Blue Magic spells from being cast with the quick magic set.
+
 ## Red Mage Subjob
 
 With RDM subjob, you get Fast Cast traits (typically 15% or 20% depending on your master level). This allows you to have a more optimal fast cast set when subbing RDM, but you may still want to have the separate normal fast cast set for when you have a different subjob. With SilverLibs, you can now use the new set named `sets.precast.FC.RDM` which will activate when you have subjob RDM (and level is greater than 0).
