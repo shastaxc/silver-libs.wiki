@@ -2,7 +2,7 @@ There are additional sets supported beyond what the other libraries already supp
 
 ## Quick Magic
 
-You can add a quick magic set by adding a `QuickMagic` breadcrumb. For example: `sets.precast.FC.QuickMagic` or `sets.precast.FC['Healing Magic'].QuickMagic.
+You can add a quick magic set by adding a `QuickMagic` breadcrumb. For example: `sets.precast.FC.QuickMagic` or `sets.precast.FC['Healing Magic'].QuickMagic`.
 There is a default list of spells in SilverLibs that are defined as quick magic compatible. When any of these spells are used, if a qualifying QuickMagic set exists in your lua, it will be used.
 The default spell list includes the following spells:
 | Spell Type    | Spell Names   |
