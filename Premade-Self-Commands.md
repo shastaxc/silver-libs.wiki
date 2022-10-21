@@ -42,5 +42,15 @@ The table below lists all the commands available through SilverLibs and describe
 | sneak  | Use Sneak. Goes through a list of possible Sneak options that you might have available, prioritizing free/cheap options. First will check if you have a JA that can Sneak you, then spells, then consumable items. |
 | invisible  | Use Invisible. Goes through a list of possible Invisible options that you might have available, prioritizing free/cheap options. First will check if you have a JA that can Invisible you, then spells, then consumable items. |
 | noinvis | Cancels Invisible effects on you. This includes buffs with similar effect as Invisible such as Camouflage and Hide. |
-| usekey | Attempts to use a key on a chest you have targeted. If you are in Abyssea targeting a Sturdy Pyxis, it will attempt to use Forbidden Key. If you are targeting any other chest and you are a THF, it will attempt to use (in this order) Skeleton Key, Living Key, and Thief's Tools. Also cancels Invisible effects on you because you cannot interact with chests while invisible. |
+| interact | Cancels Invisible effects on you because you cannot interact with things while invisible. It will also perform a few other functions depending on your target and/or area. See table below for more details on supported interactions. |
 | faceaway | Turns your character 180 degrees in-place. |
+
+Supported Interactions:
+| Target | Description |
+| ------------- | ------------- |
+| Sturdy Pyxis | If you are in Abyssea targeting a Sturdy Pyxis, it will attempt to use Forbidden Key. |
+| Any Other Chest | If you are targeting any chest (besides Sturdy Pyxis in Abyssea) and you are a THF, it will attempt to use (in this order) Skeleton Key, Living Key, and Thief's Tools. |
+| Logging Point | Use Hatchet |
+| Harvesting Point | Use Sickle |
+| Mining Point | Use Pickaxe |
+
