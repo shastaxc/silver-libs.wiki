@@ -37,8 +37,8 @@ The DW ranges and the corresponding tier names / set names are as follows:
 
 | DW Needed | Tier Name | Description |
 | --------- | --------- | ----------- |
-|    -1     | --------- | If `dw_needed` equals -1, you do not have access to any Dual Wield traits |
-|     0     | --------- | If `dw_needed` equals 0, you have access to DW but are already attack speed capped |
+|    -1     | --------- | You do not have access to any Dual Wield traits. |
+|     0     | --------- | You have access to DW but are already attack speed capped. |
 |   1 - 11  | LowDW     | You should use a set with near 11 DW in it. |
 |  11 - 18  | MidDW     | You should use a set with near 18 DW in it. |
 |  19 - 31  | HighDW    | You should use a set with near 31 DW in it. |
