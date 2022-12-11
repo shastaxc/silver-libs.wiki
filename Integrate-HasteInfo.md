@@ -31,9 +31,9 @@ You can optionally hide other player's rolls performed on you by setting "true" 
 
 ## Defining Engaged Sets
 
-By default, SilverLibs sets your `state.CombatForm` variable to one of several possible options depending on how much dual wield is needed. The amount of DW you need is pulled from the `silibs.dw_needed` variable. (Note: Never modify the `silibs.dw_needed` variable or this feature may not work at all. Use silibs.get_current_dual_wield() if you need to use the value for anything.)
+By default, SilverLibs sets your `state.CombatForm` variable to one of several possible options depending on how much dual wield is needed. The amount of DW you need is pulled from the `silibs.dw_needed` variable. (Note: Never modify the `silibs.dw_needed` variable or this feature may not work at all. Use silibs.get_dual_wield_needed() if you need to use the value for anything.)
 
-The DW ranges and the corresponding tier names / set names are as follows:
+The default DW ranges and the corresponding tier names / set names are optimized for /NIN, defined as follows:
 
 | DW Needed | Tier Name | Description |
 | --------- | --------- | ----------- |
@@ -86,6 +86,6 @@ Then your engaged sets would have the following names:
 
 ## Get Current Dual Wield Value
 
-At any time, you can get your current dual wield amount from this function `silibs.get_current_dual_wield()`
+At any time, you can get your current dual wield amount from this function `silibs.get_dual_wield_needed()`
 
 You must have the followed the "Implementation" steps above to enable this feature.
