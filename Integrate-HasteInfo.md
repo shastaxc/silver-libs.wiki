@@ -57,7 +57,9 @@ Using this default behavior, your engaged sets would have the following names:
 
 ## Customizing the Combat Forms
 
-**This is advanced, and you probably don't want to do this.** You have the option to customize this the Combat Forms updating function if you wish. To do so, you can pass a function into the enabling function in order to overwrite SilverLibs's default combat form updating function. You should only need to do this if you are currently using the `state.CombatForm` field for something other than dual wield, or if you'd like to customize the names of the combat forms, or to change the dual wield breakpoints for each tier. Here's an example of a custom update_combat_form function for someone who only wants to deal with a single DW set instead of one for multiple tiers:
+**This is advanced, and you probably don't want to do this.**
+
+You have the option to customize this the Combat Forms updating function if you wish. To do so, you can pass a function into the enabling function in order to overwrite SilverLibs's default combat form updating function. You should only need to do this if you are currently using the `state.CombatForm` field for something other than dual wield, or if you'd like to customize the names of the combat forms, or to change the dual wield breakpoints for each tier. Here's an example of a custom `update_combat_form` function for someone who only wants to deal with a single DW set instead of one for multiple tiers:
 ```lua
 function update_combat_form()
   if silibs.dw_needed >= 0 then
