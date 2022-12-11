@@ -32,6 +32,7 @@ You can optionally hide other player's rolls performed on you by setting "true" 
 ## Defining Engaged Sets
 
 By default, SilverLibs sets your `state.CombatForm` variable to one of several possible options depending on how much dual wield is needed. The tiers and the corresponding DW values are as follows:
+
 | DW Needed | Tier Name | Description |
 |    -1     | --------- | If `dw_needed` equals -1, you do not have access to any Dual Wield traits |
 |     0     | --------- | If `dw_needed` equals 0, you have access to DW but are already attack speed capped |
