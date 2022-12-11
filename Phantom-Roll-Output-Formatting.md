@@ -12,7 +12,7 @@ Rolls from others:
 ![image](https://user-images.githubusercontent.com/7599524/206883684-f2023ddb-417c-45fc-9c2c-3353d52a4be0.png)
  The roll is coming from someone else
 
-![image](https://user-images.githubusercontent.com/7599524/206883981-f042c8e6-f3b2-44f2-ac42-1c2eb6dc8e71.png)
+![image](https://user-images.githubusercontent.com/7599524/206884004-02d09313-d5fc-4675-92a5-99b2c5530045.png)
  The circled number is the current value of the roll you received
 
 ![image](https://user-images.githubusercontent.com/7599524/206883732-0be200d0-2536-4231-89b5-21aa843e0f23.png)
