@@ -28,7 +28,26 @@ If the specified functions already exist, just put the silibs part inside of it 
 ```lua
 function job_setup()
   silibs.enable_custom_roll_text()
+  state.LuzafRing = M(true, "Luzaf's Ring")
+  send_command('bind @` gs c toggle LuzafRing')
 end
+
+function init_gear_sets()
+  sets.precast.LuzafRing = {ring1="Luzaf's Ring"}
+end
+
+function job_post_precast(spell, action, spellMap, eventArgs)
+  if (spell.type == 'CorsairRoll' or spell.english == "Double-Up") then
+    if state.LuzafRing.value then
+      equip(sets.precast.LuzafRing)
+    end
+  end
+end
+```
+
+You can optionally hide other player's rolls performed on you by setting "true" in the enabling function like this:
+```lua
+  silibs.enable_custom_roll_text(true)
 ```
 
 ### If Using Selindrile Libs
@@ -37,5 +56,59 @@ If the specified functions already exist, just put the silibs part inside of it 
 ```lua
 function user_job_setup()
   silibs.enable_custom_roll_text()
+  state.LuzafRing = M(true, "Luzaf's Ring")
+  send_command('bind @` gs c toggle LuzafRing')
+end
+```
+
+You can optionally hide other player's rolls performed on you by setting "true" in the enabling function like this:
+```lua
+  silibs.enable_custom_roll_text(true)
+```
+
+## Adding the Luzaf's Detection
+
+The presence of Luzaf's Ring can only be done for yourself, so only do this for your Corsair's lua. You must add a toggle mode, a keybind to change its value, and hook into GearSwap's precast function to override the default set and equip Luzaf's Ring when you do a Phantom Roll. Here's how:
+
+### If Using Mote Libs
+
+```lua
+function job_setup()
+  state.LuzafRing = M(true, "Luzaf's Ring")
+  send_command('bind @` gs c toggle LuzafRing')
+end
+
+function init_gear_sets()
+  sets.precast.LuzafRing = {ring1="Luzaf's Ring"}
+end
+
+function job_post_precast(spell, action, spellMap, eventArgs)
+  if (spell.type == 'CorsairRoll' or spell.english == "Double-Up") then
+    if state.LuzafRing.value then
+      equip(sets.precast.LuzafRing)
+    end
+  end
+end
+```
+
+### If Using Selindrile Libs
+
+If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following in your char_job_gear.lua file:
+```lua
+function user_job_setup()
+  state.LuzafRing = M(true, "Luzaf's Ring")
+  send_command('bind @` gs c toggle LuzafRing')
+end
+
+function init_gear_sets()
+  sets.precast.LuzafRing = {ring1="Luzaf's Ring"}
+end
+
+function user_job_post_precast(spell, action, spellMap, eventArgs)
+  if (spell.type == 'CorsairRoll' or spell.english == "Double-Up") then
+    if state.LuzafRing.value then
+      equip(sets.precast.LuzafRing)
+    end
+  end
 end
 ```
