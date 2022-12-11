@@ -23,7 +23,7 @@ Rolls from others:
 
 ## Implementation
 
-See the [Installation page](https://github.com/shastaxc/silver-libs/wiki/Installation) for details.
+See the [Installation page](https://github.com/shastaxc/silver-libs/wiki/Installation) for details on first steps if you have not yet installed SilverLibs into your job lua. To implement this specific feature:
 
 ### If Using Mote Libs
 
