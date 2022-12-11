@@ -8,6 +8,10 @@ Rolls from others:
 
 ![image](https://user-images.githubusercontent.com/7599524/206883553-8ab42453-0902-4e5d-a46f-d7084951d5ea.png)
 
+## Symbols Explained
+![image](https://user-images.githubusercontent.com/7599524/206883684-f2023ddb-417c-45fc-9c2c-3353d52a4be0.png)
+ The roll is coming from someone else
+
 ## Implementation
 
 See the [Installation page](https://github.com/shastaxc/silver-libs/wiki/Installation) for details.
