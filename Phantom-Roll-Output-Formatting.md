@@ -12,6 +12,9 @@ Rolls from others:
 ![image](https://user-images.githubusercontent.com/7599524/206883684-f2023ddb-417c-45fc-9c2c-3353d52a4be0.png)
  The roll is coming from someone else
 
+![image](https://user-images.githubusercontent.com/7599524/206883732-0be200d0-2536-4231-89b5-21aa843e0f23.png)
+ The green number is the lucky number, red is unlucky
+
 ![image](https://user-images.githubusercontent.com/7599524/206883710-8db92273-3c4a-4361-a3fa-3f749253714e.png)
  Luzaf's Ring mode is enabled, so this roll should have a larger radius
 
