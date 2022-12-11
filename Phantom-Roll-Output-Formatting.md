@@ -1,4 +1,28 @@
+Changes the output text of your rolls to concise, but useful info. See below for examples.
 
+Rolls from self:
 ![image](https://user-images.githubusercontent.com/7599524/206883561-ef14ff94-a028-4185-a287-ee43bf2a72f6.png)
-
+Rolls from others:
 ![image](https://user-images.githubusercontent.com/7599524/206883553-8ab42453-0902-4e5d-a46f-d7084951d5ea.png)
+
+## Implementation
+
+See the [Installation page](https://github.com/shastaxc/silver-libs/wiki/Installation) for details.
+
+### If Using Mote Libs
+
+If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following:
+```lua
+function job_setup()
+  silibs.enable_custom_roll_text()
+end
+```
+
+### If Using Selindrile Libs
+
+If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following in your char_job_gear.lua file:
+```lua
+function user_job_setup()
+  silibs.enable_custom_roll_text()
+end
+```
