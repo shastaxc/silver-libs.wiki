@@ -47,7 +47,7 @@ The DW ranges and the corresponding tier names / set names are as follows:
 
 Using this default behavior, your engaged sets would have the following names:
 ```lua
-  sets.engaged = {}
+  sets.engaged = {} -- This set should have 0 DW in it.
   sets.engaged.LowDW = {}
   sets.engaged.MidDW = {}
   sets.engaged.HighDW = {}
@@ -80,8 +80,8 @@ Or this would go in the `user_job_setup` function if using Selindrile's lib.
 
 Then your engaged sets would have the following names:
 ```lua
-  sets.engaged = {}
-  sets.engaged.DW = {}
+  sets.engaged = {} -- This set should have 0 DW in it.
+  sets.engaged.DW = {} -- This set should have DW in it.
 ```
 
 ## Get Current Dual Wield Value
