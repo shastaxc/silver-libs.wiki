@@ -14,3 +14,4 @@
   * [Precast Sets](https://github.com/shastaxc/silver-libs/wiki/precast-sets)
   * [Equip Loop](https://github.com/shastaxc/silver-libs/wiki/Equip-Loop)
   * [Phantom Roll Output Formatting](https://github.com/shastaxc/silver-libs/wiki/Phantom-Roll-Output-Formatting)
+  * [HasteInfo Integration](https://github.com/shastaxc/silver-libs/wiki/Integrate-HasteInfo)
