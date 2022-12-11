@@ -12,6 +12,7 @@ function job_setup()
   silibs.enable_haste_info()
 end
 ```
+
 Also, you must update your combat form in the `job_handle_equipping_gear` function:
 ```lua
 function job_handle_equipping_gear(playerStatus, eventArgs)
@@ -28,6 +29,7 @@ function user_job_setup()
   silibs.enable_haste_info()
 end
 ```
+
 Also, you must update your combat form in the `job_handle_equipping_gear` function:
 ```lua
 function job_handle_equipping_gear(playerStatus, eventArgs)
@@ -35,11 +37,6 @@ function job_handle_equipping_gear(playerStatus, eventArgs)
 end
 ```
 The `silibs.update_combat_form()` is provided for you, but you can use your own function if you'd like. See the "Customizing the Combat Forms" section of this page for details.
-
-You can optionally hide other player's rolls performed on you by setting "true" in the enabling function like this:
-```lua
-  silibs.enable_custom_roll_text(true)
-```
 
 ## Defining Engaged Sets
 
