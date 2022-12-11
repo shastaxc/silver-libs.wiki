@@ -12,17 +12,29 @@ function job_setup()
   silibs.enable_haste_info()
 end
 ```
+Also, you must update your combat form in the `job_handle_equipping_gear` function:
+```lua
+function job_handle_equipping_gear(playerStatus, eventArgs)
+  silibs.update_combat_form()
+end
+```
+The `silibs.update_combat_form()` is provided for you, but you can use your own function if you'd like. See the "Customizing the Combat Forms" section of this page for details.
 
 ### If Using Selindrile Libs
 
 If the specified functions already exist, just put the silibs part inside of it in the appropriate spot. Please add the following in your char_job_gear.lua file:
 ```lua
 function user_job_setup()
-  silibs.enable_custom_roll_text()
-  state.LuzafRing = M(true, "Luzaf's Ring")
-  send_command('bind @` gs c toggle LuzafRing')
+  silibs.enable_haste_info()
 end
 ```
+Also, you must update your combat form in the `job_handle_equipping_gear` function:
+```lua
+function job_handle_equipping_gear(playerStatus, eventArgs)
+  silibs.update_combat_form()
+end
+```
+The `silibs.update_combat_form()` is provided for you, but you can use your own function if you'd like. See the "Customizing the Combat Forms" section of this page for details.
 
 You can optionally hide other player's rolls performed on you by setting "true" in the enabling function like this:
 ```lua
@@ -31,7 +43,7 @@ You can optionally hide other player's rolls performed on you by setting "true" 
 
 ## Defining Engaged Sets
 
-By default, SilverLibs sets your `state.CombatForm` variable to one of several possible options depending on how much dual wield is needed. The amount of DW you need is pulled from the `silibs.dw_needed` variable. (Note: Never modify the `silibs.dw_needed` variable or this feature may not work at all. Use silibs.get_dual_wield_needed() if you need to use the value for anything.)
+The provided `silibs.update_combat_form()` function from SilverLibs sets your `state.CombatForm` variable to one of several possible options depending on how much dual wield is needed. The amount of DW you need is pulled from the `silibs.dw_needed` variable. (Note: Never modify the `silibs.dw_needed` variable or the HasteInfo integration may not work at all; use `silibs.get_dual_wield_needed()` if you need to use the value for anything to avoid accidentally modifying it.)
 
 The default DW ranges and the corresponding tier names / set names are optimized for /NIN, defined as follows:
 
@@ -57,12 +69,16 @@ Using this default behavior, your engaged sets would have the following names:
 
 ## Customizing the Combat Forms
 
-**This is advanced, and you probably don't want to do this.**
+You have the option to use your own CombatForm updating function if you wish. To do so, just change the function you call within `job_handle_equipping_gear` from `silibs.update_combat_form()` to `update_combat_form()` and define that function somewhere in your lua.
 
-You have the option to customize this the Combat Forms updating function if you wish. To do so, you can pass a function into the enabling function in order to overwrite SilverLibs's default combat form updating function. You should only need to do this if you are currently using the `state.CombatForm` field for something other than dual wield, or if you'd like to customize the names of the combat forms, or to change the dual wield breakpoints for each tier. Here's an example of a custom `update_combat_form` function for someone who only wants to deal with a single DW set instead of one for multiple tiers:
+Some reasons you might want to use your own function include: if you are currently using the `state.CombatForm` field for something other than dual wield, if you'd like to customize the names of the combat forms, to change the dual wield breakpoints for each tier, or to equip dual wield weapons based on the feedback from HasteInfo.
+
+### If you don't want to deal with multiple DW sets
+
+Here's an example of a custom `update_combat_form` function for someone who only wants to deal with a single DW set instead of one for multiple tiers:
 ```lua
 function update_combat_form()
-  if silibs.dw_needed >= 0 then
+  if silibs.get_dual_wield_needed() <= 0 or not silibs.is_dual_wielding() then
     state.CombatForm:set('DW')
   else
     state.CombatForm:reset()
@@ -70,18 +86,33 @@ function update_combat_form()
 end
 ```
 
-And you would pass this into the enabling function like this:
-```lua
-function job_setup()
-  silibs.enable_haste_info(update_combat_form)
-end
-```
-Or this would go in the `user_job_setup` function if using Selindrile's lib.
-
-Then your engaged sets would have the following names:
+With your custom function defined, your engaged sets would then have the following names:
 ```lua
   sets.engaged = {} -- This set should have 0 DW in it.
   sets.engaged.DW = {} -- This set should have DW in it.
+```
+
+### If you want to change your DW breakpoints
+
+Here's an example of a custom `update_combat_form` function for someone who wants the DW tiers defined at different breakpoints than default:
+```lua
+function update_combat_form()
+  if silibs.get_dual_wield_needed() <= 0 or not silibs.is_dual_wielding() then
+    state.CombatForm:reset()
+  else
+    if silibs.get_dual_wield_needed() > 0 and silibs.get_dual_wield_needed() <= 6 then
+      state.CombatForm:set('LowDW')
+    elseif silibs.get_dual_wield_needed() > 6 and silibs.get_dual_wield_needed() <= 13 then
+      state.CombatForm:set('MidDW')
+    elseif silibs.get_dual_wield_needed() > 13 and silibs.get_dual_wield_needed() <= 26 then
+      state.CombatForm:set('HighDW')
+    elseif silibs.get_dual_wield_needed() > 26 and silibs.get_dual_wield_needed() <= 37 then
+      state.CombatForm:set('SuperDW')
+    elseif silibs.get_dual_wield_needed() > 37 then
+      state.CombatForm:set('MaxDW')
+    end
+  end
+end
 ```
 
 ## Get Current Dual Wield Value
@@ -89,3 +120,7 @@ Then your engaged sets would have the following names:
 At any time, you can get your current dual wield amount from this function `silibs.get_dual_wield_needed()`
 
 You must have the followed the "Implementation" steps above to enable this feature.
+
+## Determine if you are currently wearing dual-wielding weapons
+
+It's obviously easy for you to tell if you have two weapons equipped, but sometimes it can be difficult for GearSwap to know programmatically. SilverLibs provides this utility function for a quick and easy check to see if you have dual wield weapons currently equipped or not: `silibs.is_dual_wielding()`
