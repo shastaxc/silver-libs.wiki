@@ -31,19 +31,19 @@ You can optionally hide other player's rolls performed on you by setting "true" 
 
 ## Defining Engaged Sets
 
-By default, SilverLibs sets your `state.CombatForm` variable to one of several possible options depending on how much dual wield is needed. The tiers and the corresponding DW values are as follows:
+By default, SilverLibs sets your `state.CombatForm` variable to one of several possible options depending on how much dual wield is needed. The amount of DW you need is pulled from the `silibs.dw_needed` variable. (Note: Never modify the `silibs.dw_needed` variable or this feature may not work at all. Use silibs.get_current_dual_wield() if you need to use the value for anything.)
+
+The DW ranges and the corresponding tier names / set names are as follows:
 
 | DW Needed | Tier Name | Description |
 | --------- | --------- | ----------- |
 |    -1     | --------- | If `dw_needed` equals -1, you do not have access to any Dual Wield traits |
 |     0     | --------- | If `dw_needed` equals 0, you have access to DW but are already attack speed capped |
 |   1 - 11  | LowDW     | You should use a set with near 11 DW in it. |
-|  11 - 18  | MidDW     | You should use a set with near 11 DW in it. |
-|  19 - 31  | HighDW    | You should use a set with near 11 DW in it. |
-|  32 - 42  | SuperDW   | You should use a set with near 11 DW in it. |
-|    42+    | MaxDW     | You should use a set with near 11 DW in it. |
-
-Note: Never modify the `silibs.dw_needed` variable or this feature may not work at all.
+|  11 - 18  | MidDW     | You should use a set with near 18 DW in it. |
+|  19 - 31  | HighDW    | You should use a set with near 31 DW in it. |
+|  32 - 42  | SuperDW   | You should use a set with near 42 DW in it. |
+|    42+    | MaxDW     | You should use a set with 50-60 DW in it. |
 
 Using this default behavior, your engaged sets would have the following names:
 ```lua
