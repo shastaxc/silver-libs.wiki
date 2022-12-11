@@ -12,6 +12,9 @@ Rolls from others:
 ![image](https://user-images.githubusercontent.com/7599524/206883684-f2023ddb-417c-45fc-9c2c-3353d52a4be0.png)
  The roll is coming from someone else
 
+![image](https://user-images.githubusercontent.com/7599524/206883710-8db92273-3c4a-4361-a3fa-3f749253714e.png)
+ Luzaf's Ring mode is enabled, so this roll should have a larger radius
+
 ## Implementation
 
 See the [Installation page](https://github.com/shastaxc/silver-libs/wiki/Installation) for details.
