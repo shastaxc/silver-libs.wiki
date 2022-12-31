@@ -68,7 +68,7 @@ Using this default behavior, your engaged sets would have the following names:
 
 You have the option to use your own CombatForm updating function if you wish. To do so, just change the function you call within `job_handle_equipping_gear` from `silibs.update_combat_form()` to `update_combat_form()` and define that function somewhere in your lua.
 
-Some reasons you might want to use your own function include: if you are currently using the `state.CombatForm` field for something other than dual wield, if you'd like to customize the names of the combat forms, to change the dual wield breakpoints for each tier, or to equip dual wield weapons based on the feedback from HasteInfo.
+Some reasons you might want to use your own function include: if you are currently using the `state.CombatForm` field for something other than dual wield, if you'd like to customize the names of the combat forms, or to change the dual wield breakpoints for each tier.
 
 ### If you don't want to deal with multiple DW sets
 
