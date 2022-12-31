@@ -116,7 +116,7 @@ end
 
 At any time, you can get your current dual wield amount from this function `silibs.get_dual_wield_needed()`
 
-You must have the followed the "Implementation" steps above to enable this feature.
+You must have already followed the "Implementation" steps above to enable this feature.
 
 ## Determine if you are currently wearing dual-wielding weapons
 
