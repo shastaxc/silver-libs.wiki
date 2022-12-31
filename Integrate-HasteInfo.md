@@ -76,9 +76,9 @@ Here's an example of a custom `update_combat_form` function for someone who only
 ```lua
 function update_combat_form()
   if silibs.get_dual_wield_needed() <= 0 or not silibs.is_dual_wielding() then
-    state.CombatForm:set('DW')
-  else
     state.CombatForm:reset()
+  else
+    state.CombatForm:set('DW')
   end
 end
 ```
