@@ -19,7 +19,7 @@ Rolls from others:
  The green number is the lucky number, red is unlucky
 
 ![image](https://user-images.githubusercontent.com/7599524/206883710-8db92273-3c4a-4361-a3fa-3f749253714e.png)
- Luzaf's Ring mode is enabled, so this roll should have a larger radius
+ Luzaf's Ring mode is enabled, so this roll should have a larger radius. Only applies to rolls from yourself. Cannot determine what other people are wearing
 
 ## Implementation
 
