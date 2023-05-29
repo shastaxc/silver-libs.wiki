@@ -121,3 +121,5 @@ You must have already followed the "Implementation" steps above to enable this f
 ## Determine if you are currently wearing dual-wielding weapons
 
 It's obviously easy for you to tell if you have two weapons equipped, but sometimes it can be difficult for GearSwap to know programmatically. SilverLibs provides this utility function for a quick and easy check to see if you have dual wield weapons currently equipped or not: `silibs.is_dual_wielding()`
+
+Also, sometimes you wanna tell if you have the trait that allows you to dual wield even if you are not currently wielding two weapons. In that case, you can check that in `silibs.can_dual_wield()`
