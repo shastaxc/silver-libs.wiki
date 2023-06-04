@@ -58,3 +58,7 @@ sets.Velocity.Snapshot32 = {
 }
 ```
 Note: The empty set `sets.Velocity = {}` is necessary to avoid errors.
+
+### Set Name Limitations
+
+Your set names should not exceed Snapshot70 or go under Snapshot0 (duh). If your set has more than 70 snapshot, just call it `sets.Snapshot70` anyway. 70 Snapshot is the cap for the stat so having more than that in a set doesn't make any difference.
