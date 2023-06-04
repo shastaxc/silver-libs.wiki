@@ -1,6 +1,7 @@
 Handles all the logic you need to determine which set your need for precast for Ranged Attacks. It calculates how much snapshot you need from gear after factoring in:
 * Currently-equipped weapons
-* Traits, job points
+* Traits
+* Job points/gifts
 * Buffs such as Flurry, Flurry II, Embrava
 
 Also has optional handling for separate sets for when Velocity Shot is on (RNG only).
