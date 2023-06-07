@@ -53,4 +53,6 @@ Supported Interactions:
 | Logging Point | Use Hatchet |
 | Harvesting Point | Use Sickle |
 | Mining Point | Use Pickaxe |
+| Sanraku | Trade Soul Plate |
+| Maze Mongers Shopfront | Trade Maze Tabula |
 
