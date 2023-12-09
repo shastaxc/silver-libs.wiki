@@ -42,6 +42,16 @@ end
 
 It is better if you set up the `has_obi` and `has_orpheus` variables in a global character file so you don't have to copy this into every job's file. Make sure to update the value from true to false if you don't actually own the item or it will not calculate properly.
 
+## Advanced Settings
+
+### Conditional Swap
+You can specify an optional function that must evaluate to true in order for the belt swap to occur. For example, on a PLD if you only want swaps to occur when you have DefenseMode turned off:
+```lua
+silibs.enable_elemental_belt_handling(has_obi, has_orpheus, function()
+  return state.DefenseMode.value == 'None'
+end)
+```
+
 ## Known Limitations
 
 Does not have any logic to handle the individual element obis such as Korin Obi, which can provide slightly more optimized results.
