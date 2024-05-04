@@ -14,6 +14,7 @@
   * [Precast Sets](https://github.com/shastaxc/silver-libs/wiki/precast-sets)
   * [Equip Loop](https://github.com/shastaxc/silver-libs/wiki/Equip-Loop)
   * [Phantom Roll Output Formatting](https://github.com/shastaxc/silver-libs/wiki/Phantom-Roll-Output-Formatting)
+  * [Phantom ROll Custom Timers](https://github.com/shastaxc/silver-libs/wiki/Phantom-Roll-Custom-Timers)
   * [HasteInfo Integration](https://github.com/shastaxc/silver-libs/wiki/Integrate-HasteInfo)
   * [Elemental Belt Auto-Equip](https://github.com/shastaxc/silver-libs/wiki/Elemental-Belt-Auto-Equip)
   * [Snapshot Auto-Equip](https://github.com/shastaxc/silver-libs/wiki/Snapshot-Auto-Equip)
