@@ -1,4 +1,4 @@
-Utilizes the Timers plugin to create custom timers for Corsair rolls.
+Create custom timers for Corsair rolls utilizing the Timers plugin.
 
 ![image](https://github.com/shastaxc/silver-libs/assets/7599524/a164a009-536f-4bbb-91fd-b585928da087)
 
@@ -10,6 +10,8 @@ The benefits to using the custom timers are:
 ## Implementation
 
 See the [Installation page](https://github.com/shastaxc/silver-libs/wiki/Installation) for details on first steps if you have not yet installed SilverLibs into your job lua. To implement this specific feature:
+
+Make sure you have the Timers plugin installed. You can do this through the Windower launch menu.
 
 ### If Using Mote Libs
 
