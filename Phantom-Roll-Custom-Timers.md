@@ -1,4 +1,5 @@
 Utilizes the Timers plugin to create custom timers for Corsair rolls.
+![image](https://github.com/shastaxc/silver-libs/assets/7599524/a164a009-536f-4bbb-91fd-b585928da087)
 
 ## Benefits to Custom Timers vs Default Timers
 The benefits to using the custom timers are:
