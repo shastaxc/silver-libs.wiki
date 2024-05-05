@@ -27,6 +27,15 @@ function user_job_setup()
 end
 ```
 
+## Config Options
+
+You can specify a symbol you want to show at the start of the timer name to indicate that the roll is yours. If not specified, it will default to "@". You can pass in empty string if you don't want to denote a difference between your own rolls and those of others.
+
+If you want your personal timers to start with % instead, you can configure it like so:
+```lua
+  silibs.enable_custom_roll_timers('%')
+```
+
 ## Hiding the Default Timers
 It is recommended to edit your Timers's settings file to filter the default timers for rolls because otherwise you will see the same info twice.
 
@@ -42,4 +51,4 @@ with this:
 ## Limitations / Known Bugs
 * If the initial roll packet is lost, the timer should still be created when the next buff packet comes in. However, it will not include the value of the roll.
 * If a double up packet is lost, there is a second packet that attempts to read the double up value and set it properly in the timer. However, it's possible for that to get lost too. In that case, you may end up with a timer that has an incorrect value for the roll potency. The expiration time should always be accurate though.
-* There is no way to distinguish your own rolls from those that other people have given to you. We have to track both in order to provide resiliency against lost packets. This is likely why the default Timers functionality is so susceptible to failure to create timers on dropped packets, because it focuses solely on buffs you apply on yourself while ignoring those applied by others.
+* There are limited no ways to distinguish your own rolls from those that other people have given to you. We have to track both in order to provide resiliency against lost packets. This is likely why the default Timers functionality is so susceptible to failure to create timers on dropped packets, because it focuses solely on buffs you apply on yourself while ignoring those applied by others.
