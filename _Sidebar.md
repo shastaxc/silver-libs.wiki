@@ -18,3 +18,4 @@
   * [Elemental Belt Auto-Equip](https://github.com/shastaxc/silver-libs/wiki/Elemental-Belt-Auto-Equip)
   * [Snapshot Auto-Equip](https://github.com/shastaxc/silver-libs/wiki/Snapshot-Auto-Equip)
   * [Luopan UI](https://github.com/shastaxc/silver-libs/wiki/Luopan-UI)
+  * [Ammo Swapping](https://github.com/shastaxc/silver-libs/wiki/Ammo-Swapping)
