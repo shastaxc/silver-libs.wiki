@@ -1,4 +1,4 @@
-Sets your lockstyle on job or subjob change. Also reapplies your lockstyle when encumbrance changes (which normally breaks lockstyle).
+Sets your lockstyle on job or subjob change. Also reapplies your lockstyle when encumbrance changes or when your gear is forcibly unequipped by an enemy (which normally breaks lockstyle).
 
 ## Implementation
 
