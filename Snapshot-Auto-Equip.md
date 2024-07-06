@@ -30,7 +30,7 @@ end
 
 ## Set Names
 
-In addition to enabling the feature, you need to create sets with different amounts of snapshot in them. SilverLibs will find the best available set to use when you activate a RA. This matching is based on set name. Your snapshot sets must follow the following pattern "Snapshot" plus a number representing how much Snapshot gear is in the set (excluding snapshot from weapons). Example:
+In addition to enabling the feature, you need to create sets with different amounts of snapshot in them. SilverLibs will find the best available set to use when you activate a RA. This matching is based on set name. Your snapshot sets must follow the following pattern "Snapshot" plus a number representing how much Snapshot gear is in the set (excluding snapshot from weapons). Also do not include Snapshot from Traits, Job points/gifts, or buffs (these will all be calculated for you). Example:
 ```lua
 sets.Snapshot50 = {
   head="Example",
