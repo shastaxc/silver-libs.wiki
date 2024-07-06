@@ -36,6 +36,14 @@ function job_handle_equipping_gear(playerStatus, eventArgs)
   silibs.update_combat_form()
 end
 ```
+**For THF only:**
+```lua
+function job_handle_equipping_gear(playerStatus, eventArgs)
+  silibs.update_combat_form()
+  have_buff('Sneak Attack', eventArgs)
+  have_buff('Trick Attack', eventArgs)
+end
+```
 The `silibs.update_combat_form()` is provided for you, but you can use your own function if you'd like. See the "Customizing the Combat Forms" section of this page for details.
 
 ## Defining Engaged Sets
