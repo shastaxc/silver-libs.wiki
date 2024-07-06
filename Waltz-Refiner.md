@@ -24,13 +24,11 @@ end
 
 ### Configuration Options
 
-**Set stats for more accurate curing tier selection.** Override defaults with your own stats that you have while wearing your Curing Waltz gear set. If not defined, it will use defaults which will very likely be inaccurate. `base_chr` and `base_vit` are your character's CHR and VIT without gear. `bonus_chr`, `bonus_vit`, `waltz_potency`, and `waltz_self_potency` are the bonuses from gear in your Curing Waltz set.
+**Set stats for more accurate curing tier selection.** Override defaults with your own stats that you have while wearing your Curing Waltz gear set. If not defined, it will use defaults which will very likely be inaccurate. `bonus_chr`, `bonus_vit`, `waltz_potency`, and `waltz_self_potency` are the bonuses from gear in your Curing Waltz set.
 
 Example configuration:
 ```lua
 silibs.enable_waltz_refiner({
-  base_chr = 100,
-  base_vit = 100,
   bonus_chr = 100,
   bonus_vit = 100,
   waltz_potency = 25,
@@ -45,4 +43,4 @@ First, the available Curing Waltz tiers you have available is determined based o
 
 ## Caveats
 
-This function is 100% accurate when curing yourself. However, if you are curing another player, some assumptions must be made because the game does not provide all the necessary information about other players in this context. Mainly, the target's VIT affects the amount cured and that data is not sent to you. Also, if the player is not in your party/alliance, we cannot know the target's max HP, so a value is assumed. A non-party/alliance player's max HP is determined by the 'est_non_party_target_hp' stat which you can customize, or leave at default of 2000.
+This function is 100% accurate when curing yourself. However, if you are curing another player, some assumptions must be made because the game does not provide all the necessary information about other players in this context. Mainly, the target's VIT affects the amount cured and that data is not available to you. Also, if the player is not in your party/alliance, we cannot know the target's max HP, so a value is assumed. A non-party/alliance player's max HP is determined by the 'est_non_party_target_hp' stat which you can customize, or leave at the default of 2000.
