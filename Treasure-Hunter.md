@@ -129,6 +129,7 @@ There are a few things which the Mote/Sel TH libraries do not do correctly, and 
 | Efficient AoE TH | **Works!** | Doesn't even try. | Forces all Aeolian Edge and Cyclone to use TH (inefficient) but other AoE abilities are not guaranteed to work properly. |
 | All offensive actions mark enemy as tagged | **Works!** | Requires custom definitions of each individual action you want to count as a "TH Tag" action. Requires you to create custom sets in your job lua to force TH to apply properly. | Requires custom definitions of each individual action you want to count as a "TH Tag" action. Requires you to create custom sets in your job lua to force TH to apply properly. |
 
-### TODO 
+### Known limitations/bugs
 
-Add check for misses and avoid marking as tagged in that case.
+* Misses will mark target as tagged.
+* In Dynamis (D), AoE will sometimes trigger TH set even after already having tagged all enemies. It is possibly detecting some dead enemies as still alive.
