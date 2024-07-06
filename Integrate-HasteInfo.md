@@ -30,7 +30,7 @@ function user_job_setup()
 end
 ```
 
-Also, you must update your combat form in the `job_handle_equipping_gear` function:
+Also, you must update your combat form in the `job_handle_equipping_gear` function (for all jobs except THF):
 ```lua
 function job_handle_equipping_gear(playerStatus, eventArgs)
   silibs.update_combat_form()
