@@ -6,6 +6,8 @@ Create custom timers for Corsair rolls utilizing the Timers plugin.
 The benefits to using the custom timers are:
 1. The duration is more accurate than the default Roll timers provided by the Timers plugin. The default timers do not account for duration extension from Rostam Path C (or Lanun Knife Path C).
 2. These custom timers are more resilient to packet loss. With the default timers, if you drop the action packet that tells you your roll result, no timer is created at all. Custom timers have a simliar limitation, however, the custom timers will still get created when the next buff packet comes in (which happens frequently in parties).
+3. You can use timers to track rolls received by other players.
+4. Your timer will tell you if a roll was Lucky, Unlucky, or MAX (11).
 
 ## Implementation
 
@@ -56,4 +58,7 @@ with this:
 * If the initial roll packet is lost, the timer should still be created when the next buff packet comes in. However, it will not include the value of the roll.
 * If a double up packet is lost, there is a second packet that attempts to read the double up value and set it properly in the timer. However, it's possible for that to get lost too. In that case, you may end up with a timer that has an incorrect value for the roll potency. The expiration time should always be accurate though.
 * There are limited ways to distinguish your own rolls from those that other people have given to you. We have to track both in order to provide resiliency against lost packets. This is likely why the default Timers functionality is so susceptible to failure to create timers on dropped packets, because it focuses solely on buffs you apply on yourself while ignoring those applied by others.
-* If GearSwap is reloaded while you have roll buffs on, SilverLibs will try its best to track your rolls on the reload but some information gets wiped out. The exact expiration time will be off, the value will not be tracked, and whether the buff is your own or from a party member is unknown. So the best we can do is just display the name of the buff on a generic 10 minute timer. The expiration time will at least be corrected the next time a buff packet comes in.
+* If GearSwap is reloaded while you have roll buffs on, SilverLibs will try its best to track your rolls on the reload but some information gets wiped out:
+  * The expiration time. We will set it to a generic 10 minute timer, but it will be corrected the next time a buff packet comes in.
+  * The roll value
+  * Whether the buff is your own or from a party member
