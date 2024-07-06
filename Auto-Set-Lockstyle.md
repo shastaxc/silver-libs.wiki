@@ -10,7 +10,7 @@ function job_setup()
   silibs.enable_auto_lockstyle(n)
 end
 ```
-Replace `n` with a number 1-100 indicating the lockstyle set number you wish to use for that job. You must create the lockstyle set using the in-game menus found in Main Menu -> Macros -> Edit Equip. Set.
+Replace `n` with a number 1-200 indicating the lockstyle set number you wish to use for that job. You must create the lockstyle set using the in-game menus found in Main Menu -> Macros -> Edit Equip. Set.
 
 ### If Using Selindrile Libs
 
@@ -20,4 +20,4 @@ function user_job_setup()
   silibs.enable_auto_lockstyle(n)
 end
 ```
-Replace `n` with a number 1-100 indicating the lockstyle set number you wish to use for that job. You must create the lockstyle set using the in-game menus found in Main Menu -> Macros -> Edit Equip. Set.
+Replace `n` with a number 1-200 indicating the lockstyle set number you wish to use for that job. You must create the lockstyle set using the in-game menus found in Main Menu -> Macros -> Edit Equip. Set.
