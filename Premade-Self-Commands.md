@@ -49,10 +49,11 @@ Supported Interactions:
 | Target | Description |
 | ------------- | ------------- |
 | Sturdy Pyxis | If you are in Abyssea targeting a Sturdy Pyxis, it will attempt to use Forbidden Key. |
-| Any Other Chest | If you are targeting any chest (besides Sturdy Pyxis in Abyssea) and you are a THF, it will attempt to use (in this order) Skeleton Key, Living Key, and Thief's Tools. |
+| Other Chests | If you are THF and targeting a valid chest (besides Sturdy Pyxis), it will attempt to use (in this order) Skeleton Key, Living Key, and Thief's Tools. Valid chests are: Treasure Chest, Treasure Coffer, Chest, Coffer, Aurum Strongbox. |
 | Logging Point | Use Hatchet |
 | Harvesting Point | Use Sickle |
 | Mining Point | Use Pickaxe |
 | Sanraku | Trade Soul Plate |
 | Maze Mongers Shopfront | Trade Maze Tabula |
+| Abyssea NM spawn point (named '???') | Call command `//abysseapopper pop` from the [AbysseaPopper](https://github.com/shastaxc/AbysseaPopper) addon. |
 
