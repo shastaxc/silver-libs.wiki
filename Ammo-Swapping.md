@@ -35,10 +35,12 @@ In the enabling function (shown above) you must define the ammo you wish to use 
 And the different ammo types are:
 * Default: Used most of the time. It is also the fallback option in case you don't have any of the other ammo.
 * Accuracy: Used in high accuracy situations.
-* Physical_Weaponskill: Used for ranged physical weaponskills.
+* Physical_Weaponskill_Ranged: Used for ranged physical weaponskills.
 * Magic_Damage: Used when you are dealing magic damage.
 * Magic_Accuracy: Used for Light Shot and Dark Shot. You can exclude if not COR.
 * Quick_Draw: Used when performing Quick Draws (not Light or Dark). This ammo is never consumed. You can exclude if not COR.
+* Physical_Weaponskill_Melee: Used for melee physical weaponskills.
+* Magical_Weaponskill_Melee: Used for melee magical weaponskills.
 
 An example for a RNG:
 ```lua
@@ -46,23 +48,29 @@ An example for a RNG:
     Bow = {
       Default = "Chrono Arrow",
       Accuracy = "Yoichi's Arrow",
-      Physical_Weaponskill = "Chrono Arrow",
+      Physical_Weaponskill_Ranged = "Chrono Arrow",
       Magic_Damage = "Chrono Arrow",
       Magic_Accuracy = "Chrono Arrow",
+      Physical_Weaponskill_Melee = "Hauksbok Arrow", -- Does not get consumed
+      Magical_Weaponskill_Melee = "Hauksbok Arrow", -- Does not get consumed
     },
     Crossbow = {
       Default = "Quelling Bolt",
       Accuracy = "Quelling Bolt",
-      Physical_Weaponskill = "Quelling Bolt",
+      Physical_Weaponskill_Ranged = "Quelling Bolt",
       Magic_Damage = "Quelling Bolt",
       Magic_Accuracy = "Quelling Bolt",
+      Physical_Weaponskill_Melee = "Hauksbok Bolt", -- Does not get consumed
+      Magical_Weaponskill_Melee = "Hauksbok Bolt", -- Does not get consumed
     },
     Gun_or_Cannon = {
       Default = "Chrono Bullet",
       Accuracy = "Eradicating Bullet",
-      Physical_Weaponskill = "Chrono Bullet",
+      Physical_Weaponskill_Ranged = "Chrono Bullet",
       Magic_Damage = "Devastating Bullet",
       Magic_Accuracy = "Devastating Bullet",
+      Physical_Weaponskill_Melee = "Hauksbok Bullet", -- Does not get consumed
+      Magical_Weaponskill_Melee = "Hauksbok Bullet", -- Does not get consumed
     }
   })
 ```
@@ -73,10 +81,12 @@ An example for COR:
     Gun_or_Cannon = {
       Default = "Chrono Bullet",
       Accuracy = "Devastating Bullet",
-      Physical_Weaponskill = "Chrono Bullet",
+      Physical_Weaponskill_Ranged = "Chrono Bullet",
       Magic_Damage = "Living Bullet",
       Magic_Accuracy = "Devastating Bullet",
       Quick_Draw = "Hauksbok Bullet", -- Does not get consumed
+      Physical_Weaponskill_Melee = "Hauksbok Bullet", -- Does not get consumed
+      Magical_Weaponskill_Melee = "Hauksbok Bullet", -- Does not get consumed
     }
   })
 ```
