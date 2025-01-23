@@ -48,16 +48,14 @@ An example for a RNG:
       Accuracy = "Yoichi's Arrow",
       Physical_Weaponskill = "Chrono Arrow",
       Magic_Damage = "Chrono Arrow",
-      Magic_Accuracy = "Devastating Bullet",
-      Quick_Draw = "Hauksbok Bullet",
+      Magic_Accuracy = "Chrono Arrow",
     },
     Crossbow = {
       Default = "Quelling Bolt",
       Accuracy = "Quelling Bolt",
       Physical_Weaponskill = "Quelling Bolt",
       Magic_Damage = "Quelling Bolt",
-      Magic_Accuracy = "Devastating Bullet",
-      Quick_Draw = "Hauksbok Bullet",
+      Magic_Accuracy = "Quelling Bol",
     },
     Gun_or_Cannon = {
       Default = "Chrono Bullet",
@@ -65,7 +63,6 @@ An example for a RNG:
       Physical_Weaponskill = "Chrono Bullet",
       Magic_Damage = "Devastating Bullet",
       Magic_Accuracy = "Devastating Bullet",
-      Quick_Draw = "Hauksbok Bullet",
     }
   })
 ```
