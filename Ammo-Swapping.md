@@ -55,7 +55,7 @@ An example for a RNG:
       Accuracy = "Quelling Bolt",
       Physical_Weaponskill = "Quelling Bolt",
       Magic_Damage = "Quelling Bolt",
-      Magic_Accuracy = "Quelling Bol",
+      Magic_Accuracy = "Quelling Bolt",
     },
     Gun_or_Cannon = {
       Default = "Chrono Bullet",
