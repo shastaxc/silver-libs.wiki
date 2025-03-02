@@ -39,9 +39,9 @@ end
 * hpp: HP percentage which will trigger Auto-Reraise gear to equip when in 'auto' mode. Allowed values: Number 0-100.
 
 ## Restrictions
-This feature does not restrict any particular jobs. It will be used if you add the `silibs.enable_auto_reraise()` command to any job lua. But it is recommended to only use it for jobs that have Auto-Reraise gear.
+This feature does not restrict any particular jobs or gear slots. It will be used if you add the `silibs.enable_auto_reraise()` command to any job lua. But it is recommended to only use it for jobs that have Auto-Reraise gear. It does not check to see if you actually have the own the gear, does not check if your job can equip the gear, and does not check if it's in a wardrobe or inventory. Make sure your job can actually equip the gear you tell it to or nothing will happen.
 
-This feature does not restrict the slots you can equip in the 'set' config option, but it is recommended to only include Auto-Reraise gear because the configured set will override all other gear in every situation (i.e. idle, engaged, weaponskilling, precast, midcast, etc). It is recommended only to include the Auto-Reraise gear in this set in order to be minimally disruptive to your other sets.
+This feature does not restrict the slots you can equip in the 'set' config option, but it is recommended to only include Auto-Reraise gear in the configured set because it will override all other gear in every situation (i.e. idle, engaged, weaponskilling, precast, midcast, etc). It is recommended only to include the Auto-Reraise gear in this set in order to be minimally disruptive to your other sets.
 
 ## Changing modes
 You can change the AutoReraise mode using GearSwap "self command".
