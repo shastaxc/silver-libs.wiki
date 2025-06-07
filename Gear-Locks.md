@@ -7,8 +7,8 @@ SilverLibs locks works on the principle that you can assign multiple locks to a 
 
 ## Functions
 * lock
-* * Locks slots to prevent gear swapping
+  * Locks slots to prevent gear swapping
 * unlock
-* * Unlocks slots to allow gear swapping
+  * Unlocks slots to allow gear swapping
 * clearlocks
-* * Removes all locks on a slot to allow gear swapping
+  * Removes all locks on a slot to allow gear swapping
