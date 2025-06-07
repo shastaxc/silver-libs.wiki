@@ -18,7 +18,7 @@ Using these functions is only recommended for people with some programming exper
 | get_enemies_in_range(range, aoe_center_target) | Returns table of monsters within given distance, accounting for model sizes. Given range must be in yalms. |
 | get_weather_intensity() | Get current weather intensity. Returns 0 for none, 1 for single weather, 2 for double weather. |
 | is_weapon(item) | Determines whether an item is a weapon. Input must be an item name or a table with a name property. |
-| get_dual_wield_needed() | Tells you the amount of DW you need to cap attack speed. Must have the Haste Info integration enabled. |
+| get_dual_wield_needed() | Tells you the amount of DW you need to cap attack speed. Must have the [HasteInfo integration](https://github.com/shastaxc/silver-libs/wiki/Integrate-HasteInfo) enabled. |
 | is_dual_wielding() | Determines if you are currently dual wielding weapons. |
 | can_dual_wield() | Determines if you are currently capable of dual wielding by checking your traits. |
 | actual_cost(spell) | Determines MP cost of a spell accounting for buffs. Input format must be a table from Windower's resources spells.lua. |
@@ -26,8 +26,8 @@ Using these functions is only recommended for people with some programming exper
 | midaction() | Checks if you are in the middle of performing an action. This is like GearSwap's midaction() but more accurate. |
 | has_item(item_name, bags_to_search, is_temp_item) | Checks if you own an item. |
 | get_item(item_name, get_count) | Returns details of an item if you have it. If get_count is true then it will also tell you how many you have. |
-| use_sneak() | Smart selection of several forms of Sneak. |
-| use_invisible() | Smart selection of several forms of Invisible. |
-| lock(lock_name, ...) | Add a lock to slots to prevent the gear from changing. |
-| unlock(lock_name, ...) | Remove a lock from slots. |
-| clearlocks(...) | Remove all locks from slots.
+| use_sneak() | Smart selection of several forms of Sneak. Available in [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). |
+| use_invisible() | Smart selection of several forms of Invisible. Available in [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). |
+| lock(lock_name, ...) | Add a lock to slots to prevent the gear from changing. Manual locks can be added with [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). |
+| unlock(lock_name, ...) | Remove a lock from slots. Manual locks can be removed with [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). |
+| clearlocks(...) | Remove all locks from slots. Also available with [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). |
