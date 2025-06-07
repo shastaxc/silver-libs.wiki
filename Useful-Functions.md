@@ -28,6 +28,6 @@ Using these functions is only recommended for people with some programming exper
 | get_item(item_name, get_count) | Returns details of an item if you have it. If get_count is true then it will also tell you how many you have. |
 | use_sneak() | Smart selection of several forms of Sneak. Available in [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). |
 | use_invisible() | Smart selection of several forms of Invisible. Available in [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). |
-| lock(lock_name, ...) | Add a lock to slots to prevent the gear from changing. Manual locks can be added with [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). |
-| unlock(lock_name, ...) | Remove a lock from slots. Manual locks can be removed with [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). |
-| clearlocks(...) | Remove all locks from slots. Also available with [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). |
+| lock(lock_name, ...) | Add a lock to slots to prevent the gear from changing. Manual locks can be added with [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). See [Gear Locks](https://github.com/shastaxc/silver-libs/wiki/Gear-Locks) for more info. |
+| unlock(lock_name, ...) | Remove a lock from slots. Manual locks can be removed with [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). See [Gear Locks](https://github.com/shastaxc/silver-libs/wiki/Gear-Locks) for more info. |
+| clearlocks(...) | Remove all locks from slots. Also available with [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). See [Gear Locks](https://github.com/shastaxc/silver-libs/wiki/Gear-Locks) for more info. |
