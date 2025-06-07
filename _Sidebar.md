@@ -21,3 +21,4 @@
   * [Luopan UI](https://github.com/shastaxc/silver-libs/wiki/Luopan-UI)
   * [Ammo Swapping](https://github.com/shastaxc/silver-libs/wiki/Ammo-Swapping)
   * [Auto-Reraise](https://github.com/shastaxc/silver-libs/wiki/Auto%E2%80%90Reraise)
+  * [Gear Locks](https://github.com/shastaxc/silver-libs/wiki/Gear-Locks)
