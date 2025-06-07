@@ -5,6 +5,7 @@ All functions must be called with `silibs.` prepended, like `silibs.function_nam
 Using these functions is only recommended for people with some programming experience. If you misuse these functions you may break something or cause performance to take a big hit.
 
 | Function name | Description |
+| ------------- | ------------- |
 | find_ability(ability_name) | Gives detailed information about a JA, from the GearSwap resources. Use: `local index, ja = silibs.find_ability('Provoke')` |
 | get_ability_table_by_name(ability_name) | Calls `find_ability` and returns only the JA table. |
 | find_spell(spell_name) | Gives detailed information about a spell, from the GearSwap resources. Use: `local index, spell = silibs.find_spell('Blind')` |
