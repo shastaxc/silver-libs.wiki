@@ -44,6 +44,12 @@ The table below lists all the commands available through SilverLibs and describe
 | noinvis | Cancels Invisible effects on you. This includes buffs with similar effect as Invisible such as Camouflage and Hide. |
 | interact | Cancels Invisible effects on you because you cannot interact with things while invisible. It will also perform a few other functions depending on your target and/or area. See table below for more details on supported interactions. |
 | faceaway | Turns your character 180 degrees in-place. |
+| pause | Pauses and unpauses (toggle) equip loop. |
+| soultrapper | Equip Soultrapper and plates as long as you have them in inventory and use item. |
+| autoreraise | Set or cycle AutoReraise state. |
+| lock | Lock slots (prevent gear swapping) with 'manual' lock. |
+| unlock | Unlock slots (enable gear swapping) with 'manual' lock. |
+| clearlocks | Removes all locks (enable gear swapping). |
 
 Supported Interactions:
 | Target | Description |
