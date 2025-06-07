@@ -12,3 +12,12 @@ SilverLibs locks works on the principle that you can assign multiple locks to a 
   * Unlocks slots to allow gear swapping
 * clearlocks
   * Removes all locks on a slot to allow gear swapping
+
+## Usage
+There are 2 ways to perform all the functions: in-game commands or code.
+
+### In-Game Commands
+####Lock
+
+
+### Code
