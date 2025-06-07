@@ -17,7 +17,55 @@ SilverLibs locks works on the principle that you can assign multiple locks to a 
 There are 2 ways to perform all the functions: in-game commands or code.
 
 ### In-Game Commands
-####Lock
+**Lock**
+`//gs c lock <slots>`
 
+The `<slots>` can be either `all` or a list of slot names. If you don't include any slots, it defaults to `all`.
+
+More than one slot can be specified with a space-separated list such as `//gs c lock neck main hands`.
+
+When a lock is applied with an in-game command this way, the lock name `manual` is used. If you are also using locks via code, do NOT use `manual` for your lock name or you will break the ability to manage locks with in-game commands.
+
+**Unlock**
+`//gs c unlock <slots>`
+
+The `<slots>` can be either `all` or a list of slot names. If you don't include any slots, it defaults to `all`.
+
+More than one slot can be specified with a space-separated list such as `//gs c unlock neck main hands`.
+
+When a lock is removed with an in-game command this way, the lock name `manual` is used. If you are also using locks via code, do NOT use `manual` for your lock name or you will break the ability to manage locks with in-game commands.
+
+**Clearlocks**
+`//gs c clearlocks <slots>`
+
+The `<slots>` can be either `all` or a list of slot names. If you don't include any slots, it defaults to `all`.
+
+More than one slot can be specified with a space-separated list such as `//gs c clearlocks neck main hands`.
+
+When locks are removed with an in-game command this way, it removes all locks including ones applied via code.
 
 ### Code
+**Lock**
+`silibs.lock(lock_name, ...)`
+
+The first parameter is the lock name. It is required, must be a string, and cannot be a slot name.
+
+The remaining parameters must be either 'all', slot names, or blank (defaults to 'all').
+
+Example: `silibs.lock('sleep_handler', 'main', 'sub', 'ring1', 'right_ring')`
+
+**Unlock**
+`silibs.unlock(lock_name, ...)`
+
+The first parameter is the lock name. It is required, must be a string, and cannot be a slot name.
+
+The remaining parameters must be either 'all', slot names, or blank (defaults to 'all').
+
+Example: `silibs.unlock('sleep_handler', 'main', 'sub', 'ring1', 'right_ring')`
+
+**Clearlocks**
+`silibs.clearlocks(...)`
+
+All parameters must be either 'all', slot names, or blank (defaults to 'all').
+
+Example: `silibs.clearlocks('main', 'sub', 'ring1', 'right_ring')`
