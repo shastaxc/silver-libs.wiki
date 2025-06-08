@@ -2,6 +2,12 @@
 
 Back up all your GearSwap files before you begin, in case something goes wrong.
 
+## Prerequisites
+
+Some features will not work properly without the following addons installed:
+* Cancel (from the Windower launcher)
+* [HasteInfo](https://github.com/shastaxc/HasteInfo)
+
 # Choose One Base Library
 
 One of either Mote library or Selindrile library is required for SilverLibs to work. See below for implementation instructions for whichever library you choose.
