@@ -2,6 +2,7 @@
 * [Installation](https://github.com/shastaxc/silver-libs/wiki/Installation)
   * [Integrating with Mote](https://github.com/shastaxc/silver-libs/wiki/Installing-with-Mote)
   * [Integrating with Selindrile](https://github.com/shastaxc/silver-libs/wiki/Installing-with-Selindrile)
+* [Basic Functionality](https://github.com/shastaxc/silver-libs/wiki/Basic-Functionality)
 * [Useful Functions](https://github.com/shastaxc/silver-libs/wiki/Useful-Functions)
 * [Features](https://github.com/shastaxc/silver-libs/wiki/Features)
   * [Cancel Outranged WS](https://github.com/shastaxc/silver-libs/wiki/Cancel-Outranged-WS)
