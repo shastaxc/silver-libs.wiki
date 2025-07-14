@@ -13,9 +13,4 @@ function user_setup()
   silibs.user_setup_hook()
   ----------- Non-silibs content goes below this line -----------
 end
-
-function job_self_command(cmdParams, eventArgs)
-  silibs.self_command(cmdParams, eventArgs)
-  ----------- Non-silibs content goes below this line -----------
-end
 ```
