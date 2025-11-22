@@ -30,5 +30,6 @@ Using these functions is only recommended for people with some programming exper
 | use_invisible() | Smart selection of several forms of Invisible. Available in [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). |
 | lock(lock_name, ...) | Add a lock to slots to prevent the gear from changing. Manual locks can be added with [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). See [Gear Locks](https://github.com/shastaxc/silver-libs/wiki/Gear-Locks) for more info. |
 | unlock(lock_name, ...) | Remove a lock from slots. Manual locks can be removed with [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). See [Gear Locks](https://github.com/shastaxc/silver-libs/wiki/Gear-Locks) for more info. |
-| clearlocks(...) | Remove all locks from slots. Also available with [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). See [Gear Locks](https://github.com/shastaxc/silver-libs/wiki/Gear-Locks) for more info. |
+| clear_locks(...) | Remove all locks from slots. Also available with [Premade Self Commands](https://github.com/shastaxc/silver-libs/wiki/Premade-Self-Commands). See [Gear Locks](https://github.com/shastaxc/silver-libs/wiki/Gear-Locks) for more info. |
+| has_lock(...) | Checks (by name) if a specific lock is enabled on any slots. This can also check only for a specific lock in a specific slot. |
 | get_last_midcast_set() | Provides the midcast set you used in your most recent action. |
